@@ -14,4 +14,4 @@ A concept in research. Nothing here has been built or tested yet. `sizing.py` st
 
 The thrust unit and flight method described here (coaxial counter-rotating electric propellers with variable pitch on both, either or both stopped and locked edge-on in flight, on a tail-sitting aircraft that samples air while it climbs and glides) were recorded by Rithish Dharanidharan on 27 December 2026. No patent has been filed.
 
-**This folder and the WAM-4 and station drawings and `cad/wam4_station_concept` are not covered by the repository's MIT licence. All rights reserved.**
+**This folder and the WAM-4 and station drawings and `cad/wam4_station_concept` are covered by the repository's [licence](../../LICENSE). All rights reserved.**

@@ -4,6 +4,8 @@
 
 **Small electric aircraft that read the air.** By Rithish Dharanidharan, Sharjah, United Arab Emirates.
 
+> © Rithish Dharanidharan. All rights reserved. Open for checking, not for copying. See [LICENSE](LICENSE).
+
 A ground station reads one point. A satellite looks from far above. Phantom flies in between and reads the air people breathe.
 
 ## Start here
@@ -68,4 +70,6 @@ Flights happen under UAE law, with permission and a qualified pilot. Nothing her
 
 ## Licence
 
-Code and design files: see [LICENSE](LICENSE). The WAM-4 folders and drawings are not under that licence, see [simulation/wam4_concept](simulation/wam4_concept/README.md). WAM-1 grew from an open-source baseline airframe. The AI detector uses the YOLOv8n model by Ultralytics, which has its own AGPL-3.0 licence.
+**All rights reserved. © Rithish Dharanidharan.**
+
+This repository is open for one reason: so that anyone can check the work. You may read it, watch it and run it to verify it. You may not copy it, build it, sell it or use it in your own project without my written permission. See [LICENSE](LICENSE) for the full terms and the few exceptions for earlier MIT files and open-source work by others.

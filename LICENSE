@@ -1,21 +1,40 @@
-MIT License
+ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Project Phantom (Rithish Dharanidharan, Atheeq Ahmmed, Haneen)
+Copyright (c) 2025-2026 Rithish Dharanidharan, Sharjah, United Arab Emirates
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository is public for one reason: so that people can see the work
+and check that it is real. Public does not mean free to use.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This covers the designs, drawings, 3D models, circuit boards, code,
+simulations, calculations, documents, photographs and videos of Project
+Phantom and White Angel (WAM-1, WAM-2, WAM-3, WAM-4 and the autonomous
+station), and the written descriptions of the ideas behind them.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+YOU MAY
+  - read everything here, and watch the videos
+  - download a copy and run it, only to check or judge the work
+  - link to this repository
+
+YOU MAY NOT, without written permission from Rithish Dharanidharan
+  - use any part in your own product, project, competition entry or paper
+  - build, print or manufacture the aircraft, parts, boards or station
+  - copy, change, publish, share or sell any part
+  - present any of it as your own work
+
+No patent, trademark or other right is given to you by this repository.
+GitHub's own terms let its users view and fork public repositories on
+GitHub. Nothing more is granted.
+
+EXCEPTIONS
+  - Some earlier files were first released under the MIT licence. That
+    notice is kept in licenses/MIT-earlier-files.txt and still applies to
+    those files.
+  - Work by others keeps its own licence. This includes the open-source
+    baseline airframe that WAM-1 grew from, the YOLOv8n model by Ultralytics
+    (AGPL-3.0), and the libraries the code depends on.
+
+NO WARRANTY
+Everything here is a prototype, provided as it is. Nothing is certified for
+flight. You use it at your own risk.
+
+To ask for permission, open an issue in this repository.
