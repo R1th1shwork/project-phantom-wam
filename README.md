@@ -12,7 +12,7 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 
 | If you have | Open |
 |---|---|
-| 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
+| 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4) or a [smaller copy](evidence/Project-Phantom-demo-video-light.mp4): seven short chapters |
 | 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 37 pages. Pages 3 to 14 are the short read |
 | More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 213 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
