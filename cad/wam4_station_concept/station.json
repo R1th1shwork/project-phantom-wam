@@ -1,0 +1,1595 @@
+{
+ "units": "mm",
+ "up": "z",
+ "front": "-y",
+ "note": "Each state lists bodies already placed in the station axes. Files are shared between states where a body does not move. Hide wall_front, glass, service_door, door_handle, band, estop_* for a cutaway.",
+ "poses": {
+  "closed": {
+   "roof_left": "0 mm",
+   "lift": "1000 mm",
+   "shoulder": "-2.013 deg",
+   "elbow": "126.435 deg",
+   "wrist": "-124.423 deg",
+   "jaw_up": "34 mm",
+   "aircraft": "0 mm"
+  },
+  "open": {
+   "roof_left": "1560 mm",
+   "lift": "1000 mm",
+   "shoulder": "-2.013 deg",
+   "elbow": "126.435 deg",
+   "wrist": "-124.423 deg",
+   "jaw_up": "34 mm",
+   "aircraft": "0 mm"
+  },
+  "reaching": {
+   "roof_left": "1560 mm",
+   "lift": "1990 mm",
+   "shoulder": "3.234 deg",
+   "elbow": "39.785 deg",
+   "wrist": "-43.018 deg",
+   "jaw_up": "34 mm",
+   "aircraft": "2550 mm"
+  },
+  "caught": {
+   "roof_left": "1560 mm",
+   "lift": "1990 mm",
+   "shoulder": "9.993 deg",
+   "elbow": "31.872 deg",
+   "wrist": "-41.865 deg",
+   "jaw_up": "0 mm",
+   "aircraft": "2130 mm"
+  },
+  "stowed": {
+   "roof_left": "0 mm",
+   "lift": "1000 mm",
+   "shoulder": "0.937 deg",
+   "elbow": "123.519 deg",
+   "wrist": "-124.456 deg",
+   "jaw_up": "0 mm",
+   "aircraft": "0 mm"
+  }
+ },
+ "states": {
+  "closed": [
+   {
+    "body": "base",
+    "file": "base.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_front",
+    "file": "wall_front.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_back",
+    "file": "wall_back.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "glass",
+    "file": "glass.stl",
+    "color": "#5f7f95",
+    "group": "shell"
+   },
+   {
+    "body": "band",
+    "file": "band.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "estop_plate",
+    "file": "estop_plate.stl",
+    "color": "#f0b400",
+    "group": "shell"
+   },
+   {
+    "body": "estop_button",
+    "file": "estop_button.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "mast",
+    "file": "mast.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "radio",
+    "file": "radio.stl",
+    "color": "#eef0f2",
+    "group": "station"
+   },
+   {
+    "body": "beacon",
+    "file": "beacon.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "light_curtain",
+    "file": "light_curtain.stl",
+    "color": "#f0b400",
+    "group": "station"
+   },
+   {
+    "body": "cradle",
+    "file": "cradle.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "batteries",
+    "file": "batteries.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "computer",
+    "file": "computer.stl",
+    "color": "#3b4048",
+    "group": "station"
+   },
+   {
+    "body": "rack",
+    "file": "rack.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "spare_bays",
+    "file": "spare_bays.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "spare_packs",
+    "file": "spare_packs.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "column",
+    "file": "column.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_side_r",
+    "file": "wall_side_r.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_side_l",
+    "file": "wall_side_l.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "fans_r",
+    "file": "fans_r.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "fans_l",
+    "file": "fans_l.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "funnel0",
+    "file": "funnel0.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel1",
+    "file": "funnel1.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel2",
+    "file": "funnel2.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel3",
+    "file": "funnel3.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "service_door",
+    "file": "service_door.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "door_handle",
+    "file": "door_handle.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "roof_left_leaf",
+    "file": "roof_left_leaf.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_left",
+    "file": "solar_left.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_left",
+    "file": "stage_left.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "roof_right_leaf",
+    "file": "roof_right_leaf.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_right",
+    "file": "solar_right.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_right",
+    "file": "stage_right.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "carriage",
+    "file": "carriage.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "turret",
+    "file": "turret.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "upper_arm",
+    "file": "upper_arm.stl",
+    "color": "#eef0f2",
+    "group": "arm"
+   },
+   {
+    "body": "joint_caps",
+    "file": "joint_caps.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "forearm",
+    "file": "forearm.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "gripper",
+    "file": "gripper.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_top",
+    "file": "jaw_top.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_low",
+    "file": "jaw_low.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "wam4_body",
+    "file": "wam4_body.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_red",
+    "file": "wam4_red.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_dark",
+    "file": "wam4_dark.stl",
+    "color": "#3b4048",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_r",
+    "file": "wam4_wing_r.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_l",
+    "file": "wam4_wing_l.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_r",
+    "file": "wam4_wing_tip_r.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_l",
+    "file": "wam4_wing_tip_l.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_r",
+    "file": "wam4_wing_cells_r.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_l",
+    "file": "wam4_wing_cells_l.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   }
+  ],
+  "open": [
+   {
+    "body": "base",
+    "file": "base.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_front",
+    "file": "wall_front.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_back",
+    "file": "wall_back.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "glass",
+    "file": "glass.stl",
+    "color": "#5f7f95",
+    "group": "shell"
+   },
+   {
+    "body": "band",
+    "file": "band.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "estop_plate",
+    "file": "estop_plate.stl",
+    "color": "#f0b400",
+    "group": "shell"
+   },
+   {
+    "body": "estop_button",
+    "file": "estop_button.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "mast",
+    "file": "mast.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "radio",
+    "file": "radio.stl",
+    "color": "#eef0f2",
+    "group": "station"
+   },
+   {
+    "body": "beacon",
+    "file": "beacon.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "light_curtain",
+    "file": "light_curtain.stl",
+    "color": "#f0b400",
+    "group": "station"
+   },
+   {
+    "body": "cradle",
+    "file": "cradle.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "batteries",
+    "file": "batteries.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "computer",
+    "file": "computer.stl",
+    "color": "#3b4048",
+    "group": "station"
+   },
+   {
+    "body": "rack",
+    "file": "rack.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "spare_bays",
+    "file": "spare_bays.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "spare_packs",
+    "file": "spare_packs.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "column",
+    "file": "column.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_side_r",
+    "file": "wall_side_r.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_side_l",
+    "file": "wall_side_l.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "fans_r",
+    "file": "fans_r.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "fans_l",
+    "file": "fans_l.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "funnel0",
+    "file": "funnel0.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel1",
+    "file": "funnel1.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel2",
+    "file": "funnel2.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel3",
+    "file": "funnel3.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "service_door",
+    "file": "service_door.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "door_handle",
+    "file": "door_handle.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "roof_left_leaf",
+    "file": "roof_left_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_left",
+    "file": "solar_left__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_left",
+    "file": "stage_left__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "roof_right_leaf",
+    "file": "roof_right_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_right",
+    "file": "solar_right__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_right",
+    "file": "stage_right__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "carriage",
+    "file": "carriage.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "turret",
+    "file": "turret.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "upper_arm",
+    "file": "upper_arm.stl",
+    "color": "#eef0f2",
+    "group": "arm"
+   },
+   {
+    "body": "joint_caps",
+    "file": "joint_caps.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "forearm",
+    "file": "forearm.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "gripper",
+    "file": "gripper.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_top",
+    "file": "jaw_top.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_low",
+    "file": "jaw_low.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "wam4_body",
+    "file": "wam4_body.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_red",
+    "file": "wam4_red.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_dark",
+    "file": "wam4_dark.stl",
+    "color": "#3b4048",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_r",
+    "file": "wam4_wing_r.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_l",
+    "file": "wam4_wing_l.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_r",
+    "file": "wam4_wing_tip_r.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_l",
+    "file": "wam4_wing_tip_l.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_r",
+    "file": "wam4_wing_cells_r.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_l",
+    "file": "wam4_wing_cells_l.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   }
+  ],
+  "reaching": [
+   {
+    "body": "base",
+    "file": "base.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_front",
+    "file": "wall_front.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_back",
+    "file": "wall_back.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "glass",
+    "file": "glass.stl",
+    "color": "#5f7f95",
+    "group": "shell"
+   },
+   {
+    "body": "band",
+    "file": "band.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "estop_plate",
+    "file": "estop_plate.stl",
+    "color": "#f0b400",
+    "group": "shell"
+   },
+   {
+    "body": "estop_button",
+    "file": "estop_button.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "mast",
+    "file": "mast.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "radio",
+    "file": "radio.stl",
+    "color": "#eef0f2",
+    "group": "station"
+   },
+   {
+    "body": "beacon",
+    "file": "beacon.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "light_curtain",
+    "file": "light_curtain.stl",
+    "color": "#f0b400",
+    "group": "station"
+   },
+   {
+    "body": "cradle",
+    "file": "cradle.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "batteries",
+    "file": "batteries.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "computer",
+    "file": "computer.stl",
+    "color": "#3b4048",
+    "group": "station"
+   },
+   {
+    "body": "rack",
+    "file": "rack.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "spare_bays",
+    "file": "spare_bays.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "spare_packs",
+    "file": "spare_packs.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "column",
+    "file": "column.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_side_r",
+    "file": "wall_side_r.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_side_l",
+    "file": "wall_side_l.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "fans_r",
+    "file": "fans_r.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "fans_l",
+    "file": "fans_l.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "funnel0",
+    "file": "funnel0.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel1",
+    "file": "funnel1.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel2",
+    "file": "funnel2.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel3",
+    "file": "funnel3.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "service_door",
+    "file": "service_door.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "door_handle",
+    "file": "door_handle.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "roof_left_leaf",
+    "file": "roof_left_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_left",
+    "file": "solar_left__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_left",
+    "file": "stage_left__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "roof_right_leaf",
+    "file": "roof_right_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_right",
+    "file": "solar_right__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_right",
+    "file": "stage_right__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "carriage",
+    "file": "carriage__reaching.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "turret",
+    "file": "turret__reaching.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "upper_arm",
+    "file": "upper_arm__reaching.stl",
+    "color": "#eef0f2",
+    "group": "arm"
+   },
+   {
+    "body": "joint_caps",
+    "file": "joint_caps__reaching.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "forearm",
+    "file": "forearm__reaching.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "gripper",
+    "file": "gripper__reaching.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_top",
+    "file": "jaw_top__reaching.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_low",
+    "file": "jaw_low__reaching.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "wam4_body",
+    "file": "wam4_body__reaching.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_red",
+    "file": "wam4_red__reaching.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_dark",
+    "file": "wam4_dark__reaching.stl",
+    "color": "#3b4048",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_r",
+    "file": "wam4_wing_r__reaching.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_l",
+    "file": "wam4_wing_l__reaching.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_r",
+    "file": "wam4_wing_tip_r__reaching.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_l",
+    "file": "wam4_wing_tip_l__reaching.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_r",
+    "file": "wam4_wing_cells_r__reaching.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_l",
+    "file": "wam4_wing_cells_l__reaching.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   }
+  ],
+  "caught": [
+   {
+    "body": "base",
+    "file": "base.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_front",
+    "file": "wall_front.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_back",
+    "file": "wall_back.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "glass",
+    "file": "glass.stl",
+    "color": "#5f7f95",
+    "group": "shell"
+   },
+   {
+    "body": "band",
+    "file": "band.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "estop_plate",
+    "file": "estop_plate.stl",
+    "color": "#f0b400",
+    "group": "shell"
+   },
+   {
+    "body": "estop_button",
+    "file": "estop_button.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "mast",
+    "file": "mast.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "radio",
+    "file": "radio.stl",
+    "color": "#eef0f2",
+    "group": "station"
+   },
+   {
+    "body": "beacon",
+    "file": "beacon.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "light_curtain",
+    "file": "light_curtain.stl",
+    "color": "#f0b400",
+    "group": "station"
+   },
+   {
+    "body": "cradle",
+    "file": "cradle.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "batteries",
+    "file": "batteries.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "computer",
+    "file": "computer.stl",
+    "color": "#3b4048",
+    "group": "station"
+   },
+   {
+    "body": "rack",
+    "file": "rack.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "spare_bays",
+    "file": "spare_bays.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "spare_packs",
+    "file": "spare_packs.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "column",
+    "file": "column.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_side_r",
+    "file": "wall_side_r.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_side_l",
+    "file": "wall_side_l.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "fans_r",
+    "file": "fans_r.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "fans_l",
+    "file": "fans_l.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "funnel0",
+    "file": "funnel0.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel1",
+    "file": "funnel1.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel2",
+    "file": "funnel2.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel3",
+    "file": "funnel3.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "service_door",
+    "file": "service_door.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "door_handle",
+    "file": "door_handle.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "roof_left_leaf",
+    "file": "roof_left_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_left",
+    "file": "solar_left__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_left",
+    "file": "stage_left__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "roof_right_leaf",
+    "file": "roof_right_leaf__open.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_right",
+    "file": "solar_right__open.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_right",
+    "file": "stage_right__open.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "carriage",
+    "file": "carriage__reaching.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "turret",
+    "file": "turret__reaching.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "upper_arm",
+    "file": "upper_arm__caught.stl",
+    "color": "#eef0f2",
+    "group": "arm"
+   },
+   {
+    "body": "joint_caps",
+    "file": "joint_caps__caught.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "forearm",
+    "file": "forearm__caught.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "gripper",
+    "file": "gripper__caught.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_top",
+    "file": "jaw_top__caught.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_low",
+    "file": "jaw_low__caught.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "wam4_body",
+    "file": "wam4_body__caught.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_red",
+    "file": "wam4_red__caught.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_dark",
+    "file": "wam4_dark__caught.stl",
+    "color": "#3b4048",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_r",
+    "file": "wam4_wing_r__caught.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_l",
+    "file": "wam4_wing_l__caught.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_r",
+    "file": "wam4_wing_tip_r__caught.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_l",
+    "file": "wam4_wing_tip_l__caught.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_r",
+    "file": "wam4_wing_cells_r__caught.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_l",
+    "file": "wam4_wing_cells_l__caught.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   }
+  ],
+  "stowed": [
+   {
+    "body": "base",
+    "file": "base.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_front",
+    "file": "wall_front.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_back",
+    "file": "wall_back.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "glass",
+    "file": "glass.stl",
+    "color": "#5f7f95",
+    "group": "shell"
+   },
+   {
+    "body": "band",
+    "file": "band.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "estop_plate",
+    "file": "estop_plate.stl",
+    "color": "#f0b400",
+    "group": "shell"
+   },
+   {
+    "body": "estop_button",
+    "file": "estop_button.stl",
+    "color": "#c8141f",
+    "group": "shell"
+   },
+   {
+    "body": "mast",
+    "file": "mast.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "radio",
+    "file": "radio.stl",
+    "color": "#eef0f2",
+    "group": "station"
+   },
+   {
+    "body": "beacon",
+    "file": "beacon.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "light_curtain",
+    "file": "light_curtain.stl",
+    "color": "#f0b400",
+    "group": "station"
+   },
+   {
+    "body": "cradle",
+    "file": "cradle.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "batteries",
+    "file": "batteries.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "computer",
+    "file": "computer.stl",
+    "color": "#3b4048",
+    "group": "station"
+   },
+   {
+    "body": "rack",
+    "file": "rack.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "spare_bays",
+    "file": "spare_bays.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "spare_packs",
+    "file": "spare_packs.stl",
+    "color": "#2b5d8c",
+    "group": "station"
+   },
+   {
+    "body": "column",
+    "file": "column.stl",
+    "color": "#9aa1aa",
+    "group": "station"
+   },
+   {
+    "body": "wall_side_r",
+    "file": "wall_side_r.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "wall_side_l",
+    "file": "wall_side_l.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "fans_r",
+    "file": "fans_r.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "fans_l",
+    "file": "fans_l.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "funnel0",
+    "file": "funnel0.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel1",
+    "file": "funnel1.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel2",
+    "file": "funnel2.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "funnel3",
+    "file": "funnel3.stl",
+    "color": "#c8141f",
+    "group": "station"
+   },
+   {
+    "body": "service_door",
+    "file": "service_door.stl",
+    "color": "#eef0f2",
+    "group": "shell"
+   },
+   {
+    "body": "door_handle",
+    "file": "door_handle.stl",
+    "color": "#3b4048",
+    "group": "shell"
+   },
+   {
+    "body": "roof_left_leaf",
+    "file": "roof_left_leaf.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_left",
+    "file": "solar_left.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_left",
+    "file": "stage_left.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "roof_right_leaf",
+    "file": "roof_right_leaf.stl",
+    "color": "#eef0f2",
+    "group": "roof"
+   },
+   {
+    "body": "solar_right",
+    "file": "solar_right.stl",
+    "color": "#14204a",
+    "group": "roof"
+   },
+   {
+    "body": "stage_right",
+    "file": "stage_right.stl",
+    "color": "#9aa1aa",
+    "group": "roof"
+   },
+   {
+    "body": "carriage",
+    "file": "carriage.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "turret",
+    "file": "turret.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "upper_arm",
+    "file": "upper_arm__stowed.stl",
+    "color": "#eef0f2",
+    "group": "arm"
+   },
+   {
+    "body": "joint_caps",
+    "file": "joint_caps__stowed.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "forearm",
+    "file": "forearm__stowed.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "gripper",
+    "file": "gripper__stowed.stl",
+    "color": "#3b4048",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_top",
+    "file": "jaw_top__stowed.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "jaw_low",
+    "file": "jaw_low__stowed.stl",
+    "color": "#c8141f",
+    "group": "arm"
+   },
+   {
+    "body": "wam4_body",
+    "file": "wam4_body.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_red",
+    "file": "wam4_red.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_dark",
+    "file": "wam4_dark.stl",
+    "color": "#3b4048",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_r",
+    "file": "wam4_wing_r.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_l",
+    "file": "wam4_wing_l.stl",
+    "color": "#eef0f2",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_r",
+    "file": "wam4_wing_tip_r.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_tip_l",
+    "file": "wam4_wing_tip_l.stl",
+    "color": "#c8141f",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_r",
+    "file": "wam4_wing_cells_r.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   },
+   {
+    "body": "wam4_wing_cells_l",
+    "file": "wam4_wing_cells_l.stl",
+    "color": "#14204a",
+    "group": "aircraft"
+   }
+  ]
+ }
+}
