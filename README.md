@@ -2,7 +2,7 @@
 
 ![Frames from the first flight](docs/pictures/first_flight.jpg)
 
-**Small electric aircraft that read the air.**
+**Small electric aircraft made to read the air, the ground and nature.** The air sensors have flown. The rest is planned.
 
 My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Arab Emirates, and I founded Project Phantom. This page is written by me, for anyone who wants to know what I have built and whether it is real.
 
@@ -14,10 +14,10 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 36 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 226 pages, with an index |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 227 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
-**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
+**On this page:** [Why](#why-i-am-doing-this) · [More than the air](#more-than-the-air) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
 
 ---
 
@@ -36,6 +36,22 @@ So I put sensors on a plane.
 The goal is **one plane for all**: one core that a school, a farm, a city or a coast guard can fit to its own job. It should be cheap enough to own, and simple enough to repair with a printer and a hex key.
 
 Phantom is a mix of an aeroplane and a helicopter: an aircraft meant to take off straight up, and then fly efficiently on its wing. The payload has flown. The vertical take-off is still a simulation.
+
+## More than the air
+
+The ground, the sea, the animals and the plants change too, and most of those changes are seen late.
+
+| What it reads | The question | State today |
+|---|---|---|
+| **The air** | Dust, gas, CO₂, heat and humidity, at which height? | **Flown**, four times |
+| **The ground** | Which pile is warming? What was dumped since last week? | Next: heat module and camera |
+| **The sea and coast** | Is there oil, plastic or somebody in trouble? | Next: camera |
+| **Animals** | How many, where, and when do they move? Is the migration early or late this year? | Planned |
+| **Plants** | Is one species spreading, shrinking or drying out, season after season? | Planned |
+
+**The method is the same for all of them.** Fly the same path, at the same height, again and again, and compare. One flight gives a picture. A year of flights shows a migration, or a mangrove growing back.
+
+**What is still missing.** Only the air sensors have flown. My public detector finds boats, vehicles and people, and it has not been taught any animal or plant species. That needs a camera module, pictures to train on, and an ecologist who can tell me when I am wrong. The aircraft would also stay high enough not to disturb the animals it counts.
 
 ## How it works
 
