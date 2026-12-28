@@ -20,6 +20,8 @@ software/
     static/               index.html, style.css, app.js (no external libraries)
     tests/test_mercury.py tests for alerts, simulator, HTTP API
   flight_control_bench/  Arduino code: surfaces follow an MPU-6050, plus servo and thrust vectoring tests
+  flight_code_updated/   levelling code, updated December 2026: stick and MPU-6050 share the control. Not flown
+  aircraft_telemetry/    aircraft side of the radio link and raw data logger, updated December 2026. Not flown
   ground_receiver/       Arduino Nano with NRF24 and a small screen: receives telemetry from the aircraft
   arduino_logger/        one-page sensor logger
   phantom_v1_fc/         Phantom V-1 flight controller for Teensy 4.1
@@ -94,4 +96,5 @@ Status:
 cd ai_detection && python -m unittest discover -s tests -v
 cd mercury_dashboard && python -m unittest discover -s tests -v
 cd phantom_v1_fc && python tools/host_sim.py
+cd flight_code_updated/tests && g++ -std=c++11 level_core_test.cpp -o t && ./t
 ```

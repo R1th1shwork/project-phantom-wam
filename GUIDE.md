@@ -9,7 +9,7 @@ You do not need to know GitHub or write code. Click a link, look, and press Back
 2. Read the table [What is true today](README.md#what-is-true-today).
 
 **I have 15 minutes**
-1. Read [the 12-page version](docs/Project-Phantom-judge-version.pdf).
+1. Read pages 3 to 13 of [the judge edition](docs/Project-Phantom-judge-version.pdf). The pages after that hold the proof, the bibliography and a glossary.
 2. Watch [the first flight](evidence/videos/flight/01-first-flight-18-january-2026.mp4) and [the cup test](evidence/videos/live_data/01-cup-test.mp4).
 3. Open one drawing, such as [WAM-2](blueprints/WAM-2.pdf).
 
@@ -26,16 +26,16 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 
 | Part | What it covers | Page |
 |---|---|---|
-| **1. The gap in the sky** | Why the UAE needs eyes between the ground station and the satellite | 11 |
-| **2. The idea** | One core, many missions | 25 |
-| **3. How it started** | A sketch, two aircraft and four flights | 32 |
-| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 81 |
-| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 109 |
-| **6. What it is for** | One plane for all: twelve jobs for one core | 135 |
-| **7. AED 50,000** | Price, return and the money to get there | 153 |
-| **8. Doing it right** | Safety, law, sustainability and the road ahead | 167 |
-| **9. The proof** | What is real, what is simulated, and where to check it | 181 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 190 |
+| **1. The gap in the sky** | Why the UAE needs eyes between the ground station and the satellite | 12 |
+| **2. The idea** | One core, many missions | 26 |
+| **3. How it started** | A sketch, two aircraft and four flights | 33 |
+| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 82 |
+| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 110 |
+| **6. What it is for** | One plane for all: twelve jobs for one core | 136 |
+| **7. AED 50,000** | Price, return and the money to get there | 154 |
+| **8. Doing it right** | Safety, law, sustainability and the road ahead | 168 |
+| **9. The proof** | What is real, what is simulated, and where to check it | 182 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 191 |
 
 ## What the labels mean
 

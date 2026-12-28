@@ -11,3 +11,5 @@ Arduino code for testing control surfaces on the ground. **Propeller off, always
 | `tvc_sweep` | Centres the thrust vectoring mount, then sweeps it slowly |
 
 `phantom_fc` here is a bench version from October 2026. It has no radio input, so it is not a complete flight controller and it is not the software described for flights 3 and 4.
+
+For radio input, a failsafe and tests, see the [updated levelling code](../flight_code_updated).

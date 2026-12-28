@@ -13,8 +13,8 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 | If you have | Open |
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
-| 10 minutes | [The 12-page version](docs/Project-Phantom-judge-version.pdf) |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 223 pages, with an index |
+| 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 35 pages. Pages 3 to 13 are the short read |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 225 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
@@ -244,7 +244,7 @@ Every claim has a label. **Flown** means it happened in the air. **Built** means
 | Vertical take-off and landing | **Simulated** | [simulation](simulation) |
 | WAM-4 and its station | **Concept** | [cad/wam4_station_concept](cad/wam4_station_concept) |
 
-**What is not here yet.** The raw flight log is not here, and the flight graphs were made clearer using AI. The flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
+**What is not here yet.** The raw flight log is not here, and the flight graphs were made clearer using AI. The flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. An [updated version](software/flight_code_updated), written in December 2026, is here too, with the [aircraft side of the radio link](software/aircraft_telemetry). Both were tested only on a computer and have not flown. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
 
 ## What went wrong
 
@@ -275,7 +275,7 @@ If a step fails, the next one waits.
 
 | Folder | What is inside |
 |---|---|
-| [`docs/`](docs) | Full document, 12-page version, test record, materials |
+| [`docs/`](docs) | Full document, judge edition, test record, materials |
 | [`evidence/`](evidence) | The demo video, 28 test videos, flight graphs, photographs |
 | [`cad/`](cad) | 3D models: WAM-1, WAM-2, WAM-3, thrust vectoring, X1300 mounts, WAM-4 station concept |
 | [`blueprints/`](blueprints) | Drawings as PDF and JPG |
@@ -294,7 +294,7 @@ python -m pytest
 python software/mercury_dashboard/server.py --host 127.0.0.1 --port 8765 --source sim
 ```
 
-The second line runs 40 automated tests. The third starts Mercury with a sample flight. Open http://127.0.0.1:8765 and wait. An alert appears within about 45 seconds. Then unplug your internet. It keeps working.
+The second line runs 41 automated tests. The third starts Mercury with a sample flight. Open http://127.0.0.1:8765 and wait. An alert appears within about 45 seconds. Then unplug your internet. It keeps working.
 
 If something does not run, that is a finding. Please [open an issue](../../issues) and tell me.
 
