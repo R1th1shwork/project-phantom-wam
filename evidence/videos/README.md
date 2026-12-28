@@ -51,6 +51,5 @@ Each folder says what kind of test it is. Sound has been removed. Personal detai
 | Video | What it shows | Seconds |
 |---|---|---|
 | [01-thrust-vectoring-part-on-the-k2-plus](printing/01-thrust-vectoring-part-on-the-k2-plus.mp4) | A thrust vectoring part being printed | 2 |
-| [02-k2-plus-at-work](printing/02-k2-plus-at-work.mp4) | The printer at work | 2 |
 
 The simulated flight is in [simulation/media/videos](../../simulation/media/videos).

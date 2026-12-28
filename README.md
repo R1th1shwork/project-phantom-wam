@@ -2,59 +2,233 @@
 
 ![Frames from the first flight](docs/pictures/first_flight.jpg)
 
-**Small electric aircraft that read the air.** By Rithish Dharanidharan, Sharjah, United Arab Emirates.
+**Small electric aircraft that read the air.**
+
+My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Arab Emirates, and I founded Project Phantom. This page is written by me, for anyone who wants to know what I have built and whether it is real.
 
 > © Rithish Dharanidharan. All rights reserved. Open for checking, not for copying. See [LICENSE](LICENSE).
 
-A ground station reads one point. A satellite looks from far above. Phantom flies in between and reads the air people breathe.
-
-## Start here
+**New here? Open the [GUIDE](GUIDE.md).** It tells you what to look at first and how to open every file.
 
 | If you have | Open |
 |---|---|
-| 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4), seven short chapters |
+| 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The 12-page version](docs/Project-Phantom-judge-version.pdf) |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf) |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 218 pages, with an index |
+| A doubt | [All 25 test videos](evidence/videos), sorted, with a note on each one |
 
-## Check it yourself
+**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
+
+---
+
+## Why I am doing this
+
+The data arrives too late.
+
+A ground station reads one point very well. A satellite reads a whole region, on its own schedule. Between them is a gap, from the ground to a few hundred metres. That is the air people breathe. It is also the air a leak, a fire or a dust source moves through first.
+
+So I put sensors on a plane.
+
+The goal is **one plane for all**: one core that a school, a farm, a city or a coast guard can fit to its own job. It should be cheap enough to own, and simple enough to repair with a printer and a hex key.
+
+## How it works
+
+![From the air to a decision](docs/pictures/d_flow.jpg)
+
+1. **Sensors** sample the air: fine dust, carbon dioxide, gas, temperature, humidity and pressure.
+2. **The flight computer** adds a time, a place and a height.
+3. **A memory card** keeps everything, even if the radio dies.
+4. **The radio** sends a short version down, live.
+5. **Mercury**, my ground station, draws it and compares it with a limit.
+6. **A person** decides.
+
+Everything on the ground runs on one laptop. Nothing goes to a cloud.
+
+| Sensor | Reads | What it is bad at |
+|---|---|---|
+| PMS5003 | PM1.0, PM2.5, PM10 | It can read damp air as dust |
+| BME680 | Temperature, humidity, pressure, vapours | Warmed by electronics beside it |
+| SCD40 or similar | Carbon dioxide | Slow. Needs fresh air calibration |
+| MQ-135 | Several gases together | Cannot say which gas |
+| GPS | Position, height, time | Height is its weakest number |
+| MPU-6050 | Motion | Drifts slowly |
+
+These are low-cost sensors. They are good at one question: *is it worse here than there?* They are not good enough for a legal limit, and I do not claim that they are.
+
+## How it happened
+
+![The road to White Angel](docs/pictures/d_line.jpg)
+
+It can look like many projects. It is one. Every prototype answers one question for the same goal.
+
+### 1. A sketch and a box
+
+![The first sketch, and my bench](docs/pictures/ph_sketch.jpg)
+
+It started in a notebook. In December 2025 I learned to solder and joined an Arduino to a dust sensor, a gas sensor, GPS and a radio. It broke three times on the ground. One gas sensor burst on my table. Then it worked, and I made it small enough to hold in one hand.
+
+![The sensor box in my hand](docs/pictures/ph_box.jpg)
+
+[Photographs of the sensors](evidence/photos/sensors)
+
+### 2. The first flight, 18 January 2026
+
+![The Ranger with my payload](docs/pictures/ph_ranger.jpg)
+
+A pilot let me fit my box inside his FMS Ranger. A qualified pilot flew it. I did not. Flights 1 and 2 lasted 6 to 7 minutes each and went up to about 150 m. The data came back on a memory card.
+
+[Watch the first flight](evidence/videos/flight/01-first-flight-18-january-2026.mp4) · [See the graphs](evidence/flight_graphs)
+
+### 3. Data while it happens
+
+A memory card tells you what happened. I wanted to know what was *happening*. So I added a radio link and wrote a ground station.
+
+Flights 3 and 4 were on an E-flite Apprentice. The factory stabiliser was switched off. A motion sensor told my software which way was level. It held GPS lock and sent every added sensor down live.
+
+![The Apprentice and the Dolphin at home](docs/pictures/ph_two.jpg)
+
+This is one of my graphs: fine particles against height.
+
+![Particles against height](docs/pictures/fl_pm.jpg)
+
+[Live data videos](evidence/videos/live_data). In the cup test I cover the sensors, and the numbers change on the screen.
+
+### 4. The Dolphin
+
+![Ground tests after dark](docs/pictures/v_night.jpg)
+
+I spent months turning an ATOMRC Dolphin into a flying laboratory: autopilot, radio, lights, motor and sensors. Everything on it works on the ground. It has **not flown**. The battery I needed made it too heavy with every sensor on board, and I would rather say that than fly it empty for a photograph.
+
+[Bench videos](evidence/videos/bench) · [Indoor power tests](evidence/videos/indoor)
+
+### 5. The blue parts
+
+I wanted one motor that could steer. I drew a ball joint pushed by two servos and paid a print shop to make it. It tilted. Then it failed. Several versions, all paid for, all weak. So I asked myself why I was not making these.
+
+[Photographs](evidence/photos/thrust_vectoring) · [All 12 designs, in order](cad/thrust_vectoring)
+
+### 6. A printer
+
+Then I won a Creality K2 Plus in a raffle. An idea in the evening could be in my hand in the morning. I taught myself CAD, aerofoils, wing analysis and load checks. One tail fin took **34 versions**. The last change was 0.2 mm.
+
+![Thrust vectoring part, printed by me](docs/pictures/ph_tvc.jpg)
+
+Those nights became the White Angel aircraft.
+
+## The aircraft
+
+WAM means White Angel Mark. White takes in less heat. An angel looks after people from above. And a mark is a promise that there will be another one.
+
+| | WAM-1 | WAM-2 | WAM-3 |
+|---|---|---|---|
+| | ![WAM-1](docs/pictures/wam1_hero.jpg) | ![WAM-2](docs/pictures/wam2_hero.jpg) | ![WAM-3](docs/pictures/wam3_hero.jpg) |
+| **Question** | Can I print my own airframe? | Can I fix balance and add range? | Can I hover on one thrust line? |
+| **Type** | Fixed wing, motor at the back, X-tail | Fixed wing, swept, motor at the back | Two motors on one line, tilting |
+| **Size** | 997 mm span | 1,280 mm span | 431 mm tall |
+| **Weight** | 1.25 to 1.6 kg, estimated | 1.95 kg, calculated | about 1.07 kg, calculated |
+| **Battery** | 4S 2500 mAh | 4S 2200 mAh | 4S 2200 mAh |
+| **Time in the air** | | 25 to 30 min, calculated | about 6 min, calculated |
+| **State** | Tail printed | In build | In build |
+| **Flown** | No | No | No |
+| **Files** | [CAD](cad/wam1) · [Drawing](blueprints/WAM-1.pdf) | [CAD](cad/wam2) · [Drawing](blueprints/WAM-2.pdf) | [CAD](cad/wam3) · [Drawing](blueprints/WAM-3.pdf) |
+
+**WAM-1 taught me balance.** I checked it before it was finished, and the numbers said no. The balance point was about 100 mm too far back. So I stopped, kept the tail and started again.
+
+**WAM-2 is the correction.** Longer nose, battery far forward, swept wing in five sections. Balance came first this time.
+
+![WAM-2 taken apart](docs/pictures/wam2_explode.jpg)
+
+**WAM-3 is the blue idea, grown up.** Two motors, one above the other, on a mount that tilts about 12 degrees. It is a small machine for learning to balance on a column of air.
+
+**WAM-4 is a concept.** It joins WAM-2 and WAM-3 in one aircraft with its own solar station. A robotic arm catches it above the roof. It is drawn and calculated. Nothing has been built.
+
+| WAM-4 | Its station |
+|---|---|
+| ![WAM-4 concept](docs/pictures/w4_hero.jpg) | ![Station concept](docs/pictures/st_catch.jpg) |
+
+The final aircraft will not be 3D printed. Printing is for prototypes. The plan is fibreglass and carbon fibre with a honeycomb core, in sections, so that one damaged part is replaced and not the whole wing.
+
+## The brain
+
+![Phantom V-1 flight controller](docs/pictures/ph_fc.jpg)
+
+**Phantom V-1** is my own flight controller, drawn in KiCad around a Teensy 4.1. It replaces a nest of loose wires with one board. It is designed and has a second version. It has not been manufactured, because the money ran out. [Files](electronics)
+
+**Mercury** is my ground station. It shows live tiles, charts and alerts on one laptop. The version here runs on sample data, so anyone can try it. [Code](software/mercury_dashboard)
+
+![Mercury with sample data](docs/pictures/ph_dash.jpg)
+
+**The AI detector** finds boats, people and vehicles in photographs, offline. It uses a model that others trained (YOLOv8n). It is tested on sample photographs, not on my flights. [Code](software/ai_detection)
+
+## Simulation
+
+![A full vertical take-off mission](docs/pictures/c_gz.jpg)
+
+When the airspace closed, I built a sky in a computer. A WAM-1 with a tilting twin rotor stands on its tail, lifts off, leans over, flies on its wing, comes back and lands **0.05 m from the centre of the pad**.
+
+It is a simulation. There is no wind in it, and the vertical take-off kit does not exist as hardware. [Everything about it](simulation) · [The video](simulation/media/videos/wam1_vtol_gazebo_flight.mp4)
+
+## What is true today
+
+Every claim has a label. **Flown** means it happened in the air. **Built** means it exists and works on the ground. **Simulated** and **calculated** mean the numbers come from a computer. **Concept** means it is only drawn.
 
 | What I say | State | Where to check |
 |---|---|---|
 | Flights 1 and 2: my sensor payload on a borrowed FMS Ranger, up to about 150 m | **Flown** | [First flight](evidence/videos/flight), [graphs](evidence/flight_graphs), [test record](docs/TEST_RECORD.md) |
 | Flights 3 and 4: my own flight software on an E-flite Apprentice, with GPS lock and live telemetry | **Flown** | [Test record](docs/TEST_RECORD.md) |
 | Live readings from my sensors | **Built** | [Live data videos](evidence/videos/live_data) |
-| Dolphin aircraft: autopilot, radio, lights, motor | **Ground tested. Not flown** | [Indoor](evidence/videos/indoor) and [bench](evidence/videos/bench) videos |
-| Mercury ground station and offline AI detector | **Built**, run on sample data | [software](software), tests below |
-| Thrust vectoring: 12 design files, printed parts | **Built.** Bench only | [cad/thrust_vectoring](cad/thrust_vectoring), [photos](evidence/photos/thrust_vectoring) |
-| Phantom V-1 flight controller board | **Designed.** Not manufactured | [electronics](electronics) |
+| Dolphin: autopilot, radio, lights, motor | **Ground tested. Not flown** | [Indoor](evidence/videos/indoor) and [bench](evidence/videos/bench) videos |
+| Mercury and the offline AI detector | **Built**, run on sample data | [software](software), tests below |
+| Thrust vectoring: 12 designs, printed parts | **Built.** Bench only | [cad/thrust_vectoring](cad/thrust_vectoring), [photos](evidence/photos/thrust_vectoring) |
+| Phantom V-1 board | **Designed.** Not manufactured | [electronics](electronics) |
 | WAM-1 tail and fins | **Printed.** WAM-1 has not flown | [cad/wam1](cad/wam1) |
 | WAM-2 and WAM-3 | **In build.** Not flown | [cad/wam2](cad/wam2), [cad/wam3](cad/wam3), [blueprints](blueprints) |
-| Vertical take-off and landing | **Simulated** in Gazebo | [simulation](simulation) |
-| Fibreglass and carbon fibre airframe with honeycomb sections | **Planned** | The full document |
-| WAM-4 and its autonomous station | **Concept** | [cad/wam4_station_concept](cad/wam4_station_concept) |
+| Vertical take-off and landing | **Simulated** | [simulation](simulation) |
+| WAM-4 and its station | **Concept** | [cad/wam4_station_concept](cad/wam4_station_concept) |
 
-## The road
+**What is not here yet.** There is no video of flights 3 and 4, and the flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
 
-![Thrust vectoring, version 1 to 4](cad/thrust_vectoring/pictures/one_piece_versions.jpg)
+## What went wrong
 
-It can look like many projects. It is one. Every prototype answers one question for the same goal: one plane for all, that reads the air and looks after people.
+I keep these because they taught me the most.
 
-Sensors on a desk, a box that flew, live data, my own parts, my own aircraft.
+| What happened | What I changed |
+|---|---|
+| A power supply spiked and cooked a board | A proper regulator for each part, and a meter before any chip goes in |
+| A temperature sensor read 4 to 7 °C wrong and never said so | I compare every sensor with another one |
+| A gas sensor burst on the table | A fuse, a current limit, and eye protection every time |
+| The Dolphin's battery had four cells and it needed six | I check voltage, current, connector and weight before paying |
+| Vibration shook the plugs loose | I designed one board to replace the wires |
+| The blue prints failed again and again | I learned to make my own |
+| WAM-1 was far too heavy at the back | Balance is now checked first |
+
+## What comes next
+
+| When | What |
+|---|---|
+| January to March 2027 | Print WAM-2, test the wing with sandbags, weigh and balance it |
+| February to May 2027 | WAM-3: bare board test, balance code, tied-down power, tethered hover |
+| June 2027 | First flights of my own aircraft, with permission and a qualified pilot |
+| After that | The sensors on my own aircraft, then a first site that flies the same path every week |
+
+If a step fails, the next one waits.
 
 ## Folders
 
 | Folder | What is inside |
 |---|---|
-| `docs/` | Full document, 12-page version, test record, materials |
-| `evidence/` | Every test video, flight graphs, photographs |
-| `cad/` | 3D models: WAM-1, WAM-2, WAM-3, thrust vectoring, X1300 mounts, WAM-4 station concept |
-| `blueprints/` | Drawings as PDF and JPG |
-| `electronics/` | KiCad boards and factory files, versions 1 and 2 |
-| `software/` | Ground station, AI detector, flight control tests, receiver, flight controller firmware |
-| `simulation/` | Gazebo world, aircraft model, flight log and video |
-| `analysis/` | Balance, flight and cost calculations |
+| [`docs/`](docs) | Full document, 12-page version, test record, materials |
+| [`evidence/`](evidence) | The demo video, 25 test videos, flight graphs, photographs |
+| [`cad/`](cad) | 3D models: WAM-1, WAM-2, WAM-3, thrust vectoring, X1300 mounts, WAM-4 station concept |
+| [`blueprints/`](blueprints) | Drawings as PDF and JPG |
+| [`electronics/`](electronics) | KiCad boards and factory files, versions 1 and 2 |
+| [`software/`](software) | Ground station, AI detector, flight control tests, receiver, flight controller firmware |
+| [`simulation/`](simulation) | Gazebo world, aircraft model, flight log and video |
+| [`analysis/`](analysis) | Balance, flight and cost calculations |
 
 ## Run it
+
+You need Python 3.10 or newer.
 
 ```bash
 pip install -r software/requirements.txt -r simulation/requirements.txt pytest
@@ -62,7 +236,9 @@ python -m pytest
 python software/mercury_dashboard/server.py --host 127.0.0.1 --port 8765 --source sim
 ```
 
-Then open http://127.0.0.1:8765. An alert appears within about 45 seconds. No internet is needed.
+The second line runs 40 automated tests. The third starts Mercury with a sample flight. Open http://127.0.0.1:8765 and wait. An alert appears within about 45 seconds. Then unplug your internet. It keeps working.
+
+If something does not run, that is a finding. Please [open an issue](../../issues) and tell me.
 
 ## Safety
 
@@ -73,3 +249,7 @@ Flights happen under UAE law, with permission and a qualified pilot. Nothing her
 **All rights reserved. © Rithish Dharanidharan.**
 
 This repository is open for one reason: so that anyone can check the work. You may read it, watch it and run it to verify it. You may not copy it, build it, sell it or use it in your own project without my written permission. See [LICENSE](LICENSE) for the full terms and the few exceptions for earlier MIT files and open-source work by others.
+
+---
+
+*Somebody should look after the air. I would like to help.*

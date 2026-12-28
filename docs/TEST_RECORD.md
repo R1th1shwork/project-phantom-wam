@@ -22,4 +22,4 @@ About 28 minutes of flight data are logged across the four flights. The total fl
 
 ## Video files
 
-`evidence/videos/12` is the first flight. The rest are ground tests.
+The first flight is in `evidence/videos/flight`. The other folders are ground tests. `evidence/videos/README.md` lists all 25 clips.
