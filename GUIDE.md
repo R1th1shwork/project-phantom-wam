@@ -9,7 +9,7 @@ You do not need to know GitHub or write code. Click a link, look, and press Back
 2. Read the table [What is true today](README.md#what-is-true-today).
 
 **I have 15 minutes**
-1. Read pages 3 to 13 of [the judge edition](docs/Project-Phantom-judge-version.pdf). The pages after that hold the proof, the bibliography and a glossary.
+1. Read pages 3 to 14 of [the judge edition](docs/Project-Phantom-judge-version.pdf). The pages after that hold the proof, the bibliography and a glossary.
 2. Watch [the first flight](evidence/videos/flight/01-first-flight-18-january-2026.mp4) and [the cup test](evidence/videos/live_data/01-cup-test.mp4).
 3. Open one drawing, such as [WAM-2](blueprints/WAM-2.pdf).
 

@@ -13,8 +13,8 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 | If you have | Open |
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
-| 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 36 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 227 pages, with an index |
+| 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 37 pages. Pages 3 to 14 are the short read |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 230 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [More than the air](#more-than-the-air) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
