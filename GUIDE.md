@@ -33,9 +33,9 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 | **5. The brain** | Sensors, flight controller, Mercury and edge AI | 109 |
 | **6. What it is for** | One plane for all: twelve jobs for one core | 135 |
 | **7. AED 50,000** | Price, return and the money to get there | 153 |
-| **8. Doing it right** | Safety, law, sustainability and the road ahead | 165 |
-| **9. The proof** | What is real, what is simulated, and where to check it | 179 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 188 |
+| **8. Doing it right** | Safety, law, sustainability and the road ahead | 167 |
+| **9. The proof** | What is real, what is simulated, and where to check it | 181 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 190 |
 
 ## What the labels mean
 

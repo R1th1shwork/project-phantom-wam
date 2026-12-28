@@ -4,10 +4,18 @@
 
 Use them for the general shape, and not for exact values. Making a graph clearer can change numbers, and there are signs of that here:
 
-- PM10 is drawn below PM2.5. That cannot be right, because PM10 includes PM2.5.
+- PM10 reads below PM2.5. PM10 includes PM2.5, so it should be higher. I treat this as a sensor error.
 - The temperature falls about 12 °C in 150 m. Normal air cools by one or two degrees over that height.
 - Carbon dioxide rises to 850 ppm. Outdoors it should stay close to even.
 
+My sensor can make errors. This is a student project, and a reference monitor costs far more.
+
 The raw log is not in this repository.
 
-Pictures 28 and 29 are photographs of my ground station screens during tests.
+## Pictures 26 to 29
+
+Photographs of my ground station screen during tests.
+
+**About the name.** In the first version, Mercury and Phantom were both called AURA. I renamed them. The ground station is now Mercury, and the project is Project Phantom. The old name and private details are cropped out or blurred in these pictures.
+
+In picture 27, the small text on the screen says that the program was using estimated values at that moment. So I count it as a picture of the screen working, and not as a measurement.

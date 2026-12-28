@@ -1,6 +1,6 @@
 # Test videos
 
-Each folder says what kind of test it is. Sound has been removed. Personal details such as position and browser bookmarks are blurred or trimmed.
+Each folder says what kind of test it is. Other people were with me during the tests, for safety, and they were talking, so the sound has been removed. In some older clips the ground station had its first name, AURA. It is now Mercury. Personal details such as position and browser bookmarks are blurred or trimmed.
 
 ## Flight
 

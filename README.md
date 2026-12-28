@@ -14,10 +14,10 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The 12-page version](docs/Project-Phantom-judge-version.pdf) |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 220 pages, with an index |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 223 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
-**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
+**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
 
 ---
 
@@ -53,7 +53,7 @@ Everything on the ground runs on one laptop. Nothing goes to a cloud.
 | GPS | Position, height, time | Height is its weakest number |
 | MPU-6050 | Motion | Drifts slowly |
 
-These are low-cost sensors. They are good at one question: *is it worse here than there?* They are not good enough for a legal limit, and I do not claim that they are.
+My sensors can make errors. This is a student project, and a reference monitor costs far more. They are good at one question: *is it worse here than there?* They are not good enough for a legal limit, and I do not claim that they are.
 
 ## How it happened
 
@@ -169,6 +169,42 @@ It would be strange to build a machine for the environment that harms it. So eve
 A kilometre of flight should cost about **0.5 g of CO₂**, calculated. A diesel pickup gives off about 320 g. The larger gain is in what the aircraft finds: a waste pile that is warming, a leak or a dust source, **while it is still small**.
 
 What is still hard: the planned composites are harder to recycle than printed plastic. My answer is small sections, so that less is thrown away, and less often.
+
+## What it costs, and what it replaces
+
+**A whole flight day with Phantom should cost less than a single helicopter hour.** Prices seen on 28 December 2026, at 3.6725 dirhams to the dollar.
+
+| Way of looking | What it costs | Where the number comes from |
+|---|---|---|
+| **Helicopter with a crew** | About AED 3,700 to 9,800 for **one flight hour** | [Thunder Said Energy](https://thundersaidenergy.com/?p=72344), about USD 1,000 an hour to run a Bell 407. [IBISWorld](https://www.ibisworld.com/united-states/procurement/helicopter-charter-services/52871137/), USD 2,680 an hour to charter in 2026 |
+| **Hired drone crew, UAE** | AED 2,000 to 8,000 for **one day** | [SmartQHSE](https://www.smartqhse.com/safety-blog/drone-inspection-construction-uae) |
+| **Phantom, my target** | About **AED 2,060 for one flight day** | My calculation, below |
+
+One year of 48 flight days costs about AED 82,400 to run: crew and travel, permits, insurance, spares and software. That is AED 1,717 a day. The AED 50,000 price, shared over three years, adds AED 347. Together that is about **AED 2,060 a day**.
+
+| Buying a system that reads the air | AED | Source |
+|---|---|---|
+| DJI Matrice 350 RTK, no battery or charger | 23,200 | [AMT, Dubai](https://amt.tv/dji-matrice-350-rtk-drone.html) |
+| Two TB65 batteries, 3,200 each | 6,400 | [AeroSmart, Dubai](https://store.aerosmart.ae/product/dji-matrice-350-rtk-5-3) |
+| BS65 charging station | 4,950 | [AeroSmart, Dubai](https://store.aerosmart.ae/product/dji-matrice-350-rtk-5-3) |
+| Sniffer4D Mini2 air sensor, USD 8,960 | about 32,900 | [Blue Skies Drone Shop](https://blueskiesdroneshop.com/products/sniffer4d-mini2), price in the page data, quote needed |
+| **Imported drone, ready to read the air** | **about 67,450** | Before shipping of the sensor, tax and training |
+| **Phantom, complete system** | **50,000** | My target price, about 26 percent less |
+
+| When something breaks | Imported drone | Phantom |
+|---|---|---|
+| **What you do** | Register the case and [send it back](https://enterprise.dji.com/fr/djicare-enterprise) | Print the part where you are |
+| **How long** | About five working days after they receive it, plus shipping | The next morning |
+| **Cost of a small part** | A service plan, or the repair fee | One 54 g fin is about AED 11 of plastic, at [AED 197 a kilo](https://ae.pricena.com/en/product/3d-printer-filament-pla-1kg-for-3d-printing-1-75mm-3d-printer-monkx-color-pla-gn-1kg-price-in-dubai-uae-140864472) |
+
+A small helicopter gives off about [322 kg of CO₂ equivalent an hour](https://www.climatiq.io/data/emission-factor/54ca9be1-dbc0-4c84-8e28-9fc2156721a6). WAM-2 should fly for an hour on about 0.03 kg, calculated. The helicopter figure covers fuel only.
+
+**Where this is not fair to the others**
+
+- A helicopter covers far more ground in an hour, and it can carry people. For a coast of thousands of square kilometres it is still the right tool.
+- The helicopter prices are from the United States. I found no published UAE price for one.
+- The Phantom numbers are targets and calculations. My own aircraft has not flown yet.
+- The DJI system exists today and is proven. If a site needs only photographs, it is cheaper than mine.
 
 ## The brain
 

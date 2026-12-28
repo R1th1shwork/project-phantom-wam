@@ -5,7 +5,7 @@
 | Flights 1 and 2, payload on a borrowed FMS Ranger, data to SD card | Flight | Data recovered. 6 to 7 minutes each, up to 150 m |
 | Flights 3 and 4, E-flite Apprentice, own flight software with an MPU-6050 and RadioLink R12F receiver, factory stabiliser off, GPS lock, live NRF24 telemetry, more sensors | Flight | Flown by the founder, with a qualified pilot beside him on a second transmitter, ready to take over. Levelled itself after a jerk. Live data received from every added sensor |
 | PM2.5 sensor beside another sensor at the flying club, ground level | Ground | Compared before relying on it in the air. Not yet compared with a certified station |
-| Indoor Mercury test, first session | Ground | 25.9 °C, 39%, PM2.5 16, PM10 27, raw gas 778 to 797 |
+| Indoor Mercury test, first session | Ground | 25.9 °C, 39%, raw gas 778 to 797. The PM2.5 16 and PM10 27 on the screen may have been estimated by the program |
 | Indoor Mercury test, second session | Ground | 26.7 to 26.8 °C, 58%, raw gas 786 |
 | ATOMRC Dolphin at power | Ground | Not flown. The first battery was four cells and it needed six. The bigger pack was then too heavy with every sensor on board. Vibration also shook sensor plugs loose during the test at power |
 | Flight controller mathematics | Computer | Pass |
