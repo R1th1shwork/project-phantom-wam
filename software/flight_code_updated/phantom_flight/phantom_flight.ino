@@ -1,17 +1,24 @@
 /*
  * Phantom levelling code, UPDATED VERSION, 28 December 2026.
  *
- * This is a new, cleaned version of my levelling software. It is NOT the file
- * that was on the aircraft for flights 3 and 4. It has been tested on a laptop.
- * It has not been flown.
+ * This follows the OLD design of flights 3 and 4: an Arduino Nano, four servos,
+ * an M10 GPS and an MPU-6050. That design is a much older version and is no
+ * longer used. This file was rewritten in December 2026. It is NOT the exact
+ * file that flew. It has been tested on a laptop, and it has not been flown.
  *
- * Board:    Arduino Nano or Uno
+ * The current version runs on a Teensy 4.1 and is still in development. It will
+ * be added to this repository when it is ready. An early draft is in
+ * software/phantom_v1_fc.
+ *
+ * Board:    Arduino Nano
  * Sensor:   MPU-6050 (GY-521), wired as in phantom_fc: SCL to A4, SDA to A5.
  *             That is the opposite of the Nano's own I2C pins, so this file
  *             talks to the sensor in software.
  * Receiver: any receiver with normal servo outputs
  *             roll D2, pitch D3, rudder D4, mode switch D5
- * Servos:   both ailerons D9, elevator D10, rudder D11
+ * GPS:      M10. GPS TX to Nano D0 (RX), 5V, GND. Unplug it while uploading.
+ *             The GPS gives each reading a place. It does not steer.
+ * Servos:   four. Left and right aileron share D9, elevator D10, rudder D11
  *
  * THROTTLE NEVER GOES THROUGH THIS BOARD. It goes from the receiver to the
  * speed controller, so a mistake here cannot start the motor.
@@ -24,6 +31,9 @@
  */
 #include <Servo.h>
 #include "level_core.h"
+#include "gps_nmea.h"
+
+const uint32_t GPS_BAUD = 38400;           // usual for an M10. Some modules use 9600 or 115200
 
 const uint8_t MPU = 0x68;
 const uint8_t PIN_SCL = A4, PIN_SDA = A5;
@@ -32,6 +42,7 @@ const float YAW_DAMP = 0.002f;             // the sensor only steadies the rudde
 const uint32_t RC_LOST_MS = 500, IMU_LOST_MS = 100;
 
 Gains gains;
+GpsReader gps;
 LevelAxis rollAxis, pitchAxis;
 Servo aileron, elevator, rudder;
 
@@ -105,7 +116,7 @@ bool mpuRead(float a[3], float w[3]) {
 }
 
 void setup() {
-  Serial.begin(115200);
+  Serial.begin(GPS_BAUD);                  // the GPS and the readings share this port
   high(PIN_SCL); high(PIN_SDA);
   mpuWrite(0x6B, 0x01);   // wake up
   mpuWrite(0x1A, 0x03);   // 44 Hz filter against vibration
@@ -128,6 +139,7 @@ void setup() {
 }
 
 void loop() {
+  while (Serial.available()) gps.feed((char)Serial.read());
   uint32_t us = micros();
   if (us - lastUs < 10000) return;           // 100 times a second, twice as fast as the servos
   float dt = (us - lastUs) * 1e-6f; lastUs = us;
@@ -164,9 +176,18 @@ void loop() {
   elevator.writeMicroseconds(1500 + (int)(outP * 500));
   rudder.writeMicroseconds(1500 + (int)(outY * 500));
 
+  // Short lines in turn, so that printing never holds up the servos.
+  // A,roll,pitch,radio ok,sensor ok     G,latitude,longitude,height in cm,satellites,fix
   if (ms - lastPrint > 100) {
     lastPrint = ms;
-    Serial.print(rollAxis.angle, 1); Serial.print(','); Serial.print(pitchAxis.angle, 1); Serial.print(',');
-    Serial.print(rcOk); Serial.print(','); Serial.println(imuOk);
+    static bool place = false;
+    place = !place;
+    if (place) {
+      Serial.print(F("G,")); Serial.print(gps.lat); Serial.print(','); Serial.print(gps.lon); Serial.print(',');
+      Serial.print(gps.altCm); Serial.print(','); Serial.print(gps.sats); Serial.print(','); Serial.println(gps.fix);
+    } else {
+      Serial.print(F("A,")); Serial.print(rollAxis.angle, 1); Serial.print(','); Serial.print(pitchAxis.angle, 1);
+      Serial.print(','); Serial.print(rcOk); Serial.print(','); Serial.println(imuOk);
+    }
   }
 }

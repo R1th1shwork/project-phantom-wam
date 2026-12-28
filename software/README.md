@@ -20,7 +20,7 @@ software/
     static/               index.html, style.css, app.js (no external libraries)
     tests/test_mercury.py tests for alerts, simulator, HTTP API
   flight_control_bench/  Arduino code: surfaces follow an MPU-6050, plus servo and thrust vectoring tests
-  flight_code_updated/   levelling code, updated December 2026: stick and MPU-6050 share the control. Not flown
+  flight_code_updated/   updated code for the older Arduino Nano design (4 servos, M10 GPS, MPU-6050). Not flown
   aircraft_telemetry/    aircraft side of the radio link and raw data logger, updated December 2026. Not flown
   ground_receiver/       Arduino Nano with NRF24 and a small screen: receives telemetry from the aircraft
   arduino_logger/        one-page sensor logger
@@ -75,6 +75,8 @@ python detect.py --image samples/coast_boat.jpg --out runs_boat
 Output: `*_annotated.jpg` with boxes, `alerts.json` with every detection.
 
 ## 3. Phantom V-1 FC (Teensy 4.1)
+
+This is an early draft. The current version is still in development and will be added when it is ready.
 
 Control loop: IMU @ 1 kHz -> complementary AHRS -> angle P loop @ 250 Hz ->
 rate PID loop @ 500 Hz -> X-tail / quad-plane mixer -> PWM. Failsafe latches on

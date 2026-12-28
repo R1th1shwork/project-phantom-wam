@@ -9,7 +9,7 @@
 | Indoor Mercury test, second session | Ground | 26.7 to 26.8 °C, 58%, raw gas 786 |
 | ATOMRC Dolphin at power | Ground | Not flown. The first battery was four cells and it needed six. The bigger pack was then too heavy with every sensor on board. Vibration also shook sensor plugs loose during the test at power |
 | Flight controller mathematics | Computer | Pass |
-| Updated levelling code, 28 December 2026 | Computer | Eleven checks pass on a laptop. Not run on the aircraft, and not flown |
+| Updated code for the older Arduino Nano design, 28 December 2026 | Computer | Sixteen checks pass on a laptop. Not run on the aircraft, and not flown |
 | WAM-1 balance check, 29 November 2026 | Calculation | Static margin about -47%. Not flyable as drawn |
 | Vertical take-off mission in Gazebo | Simulation | Landed 0.05 m from the pad centre |
 | WAM-1 prints | Print | Tail hub and one fin good, two fins failed |

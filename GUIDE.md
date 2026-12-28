@@ -35,7 +35,7 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 | **7. AED 50,000** | Price, return and the money to get there | 154 |
 | **8. Doing it right** | Safety, law, sustainability and the road ahead | 168 |
 | **9. The proof** | What is real, what is simulated, and where to check it | 182 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 191 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 192 |
 
 ## What the labels mean
 

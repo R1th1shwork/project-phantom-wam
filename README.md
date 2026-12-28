@@ -14,7 +14,7 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 35 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 225 pages, with an index |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 226 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
@@ -244,7 +244,9 @@ Every claim has a label. **Flown** means it happened in the air. **Built** means
 | Vertical take-off and landing | **Simulated** | [simulation](simulation) |
 | WAM-4 and its station | **Concept** | [cad/wam4_station_concept](cad/wam4_station_concept) |
 
-**What is not here yet.** The raw flight log is not here, and the flight graphs were made clearer using AI. The flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. An [updated version](software/flight_code_updated), written in December 2026, is here too, with the [aircraft side of the radio link](software/aircraft_telemetry). Both were tested only on a computer and have not flown. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
+**Why my own aircraft have not flown.** The war in the region closed the airspace, and it stayed closed through the months when I was free. It opened again around November and December, when I was already preparing for my board exams. So the Dolphin and the White Angel aircraft have not flown yet. The Dolphin also had a battery and weight problem. I used that time to test on the computer. The full vertical take-off mission was simulated in Gazebo, and the balance and performance of WAM-2 were calculated.
+
+**What is not here yet.** The raw flight log is not here, and the flight graphs were made clearer using AI. The flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. Flights 3 and 4 used a much older design, with an Arduino Nano, four servos, an M10 GPS and an MPU-6050. I no longer use it. [Updated code for that design](software/flight_code_updated) is here, with the [aircraft side of the radio link](software/aircraft_telemetry). Both were tested only on a computer and have not flown. The current version runs on a Teensy 4.1 and is still in development. I will add it here when it is ready. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
 
 ## What went wrong
 
