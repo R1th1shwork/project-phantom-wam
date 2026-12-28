@@ -14,14 +14,18 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 36 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 225 pages, with an index |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 226 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
 
 ---
 
+> **Actively in development.** WAM-2 and WAM-3 are in build now, and this repository keeps changing as the work goes on.
+
 ## Why I am doing this
+
+**All of this was possible because of one small thought in my mind: why should protecting our home be a burden? It should not be. That is why I made all of this.**
 
 Data about the air often arrives too late.
 
@@ -180,9 +184,22 @@ What is still hard: the planned composites are harder to recycle than printed pl
 |---|---|---|
 | **Helicopter with a crew** | About AED 3,700 to 9,800 for **one flight hour** | [Thunder Said Energy](https://thundersaidenergy.com/?p=72344), about USD 1,000 an hour to run a Bell 407. [IBISWorld](https://www.ibisworld.com/united-states/procurement/helicopter-charter-services/52871137/), USD 2,680 an hour to charter in 2026 |
 | **Hired drone crew, UAE** | AED 2,000 to 8,000 for **one day** | [SmartQHSE](https://www.smartqhse.com/safety-blog/drone-inspection-construction-uae) |
-| **Phantom, my target** | About **AED 2,060 for one flight day** | My calculation, below |
+| **Phantom, full service** | About **AED 2,060 for one flight day**, with pilot, permits and insurance | My calculation, below |
+| **Phantom, aircraft only** | About **AED 50 for one flight hour** | My estimate, below |
 
 One year of 48 flight days costs about AED 82,400 to run: crew and travel, permits, insurance, spares and software. That is AED 1,717 a day. The AED 50,000 price, shared over three years, adds AED 347. Together that is about **AED 2,060 a day**.
+
+**The aircraft itself is much cheaper than that: about AED 50 for each flight hour.** I print most of it, so a flight hour costs power, battery wear, wear on the airframe, and repairs. The pilot, the permits and the insurance are the expensive part of the day.
+
+| One flight hour, aircraft only | AED | How I got it |
+|---|---|---|
+| Electricity | under 1 | About 66 Wh for an hour, calculated |
+| Battery wear | about 3 | A pack at AED 250, 200 charges, a little over two charges an hour |
+| Aircraft wear | 30 | WAM-2 at AED 4,500, shared over 150 flight hours |
+| Propellers, printed parts, repairs | 15 | My allowance |
+| **Together** | **about 50** | An estimate. The aircraft has not flown yet |
+
+If the aircraft lasts 100 hours the answer is about AED 64. If it lasts 300 hours it is about AED 34. I will replace this estimate with a measured number after the first season.
 
 | Buying a system that reads the air | AED | Source |
 |---|---|---|
