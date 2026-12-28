@@ -14,7 +14,7 @@ Also saves the camera frames (chase camera in flight, hover camera while
 the aircraft is on its tail) and a telemetry CSV.
 
 Run inside the Gazebo environment (pixi env with gz-sim and gz-transport):
-    ./pixi.exe run python <repo>/vtol_sim/tools/gz_run.py --out ... --frames ...
+    ./pixi.exe run python <repo>/simulation/tools/gz_run.py --out ... --frames ...
 """
 from __future__ import annotations
 

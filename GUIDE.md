@@ -26,16 +26,16 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 
 | Part | What it covers | Page |
 |---|---|---|
-| **1. The gap in the sky** | Why the UAE needs eyes between the ground station and the satellite | 12 |
-| **2. The idea** | One core, many missions | 26 |
-| **3. How it started** | A sketch, two aircraft and four flights | 33 |
-| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 82 |
-| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 110 |
-| **6. What it is for** | One plane for all: twelve jobs for one core | 137 |
-| **7. AED 50,000** | Price, return and the money to get there | 155 |
-| **8. Doing it right** | Safety, law, sustainability and the road ahead | 169 |
-| **9. The proof** | What is real, what is simulated, and where to check it | 183 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 194 |
+| **1. The gap in the sky** | Why the UAE needs eyes between the ground station and the satellite | 11 |
+| **2. The idea** | One core, many missions | 25 |
+| **3. How it started** | A sketch, two aircraft and four flights | 32 |
+| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 80 |
+| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 108 |
+| **6. What it is for** | One plane for all: twelve jobs for one core | 134 |
+| **7. AED 50,000** | Price, return and the money to get there | 152 |
+| **8. Doing it right** | Safety, law, sustainability and the road ahead | 166 |
+| **9. The proof** | What is real, what is simulated, and where to check it | 180 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 191 |
 
 ## What the labels mean
 

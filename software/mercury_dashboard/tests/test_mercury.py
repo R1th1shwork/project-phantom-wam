@@ -1,6 +1,6 @@
 """Mercury ground-station tests (stdlib unittest).
 
-Run from phantom_software/mercury_dashboard:
+Run from software/mercury_dashboard:
     python -m unittest discover -s tests -v
 """
 import json

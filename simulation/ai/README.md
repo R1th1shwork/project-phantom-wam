@@ -1,17 +1,15 @@
 # AI image detection (inside the VTOL simulation folder)
 
-Same detector as the Phantom Software drop: a pre-trained **YOLOv8n** neural
+This is a copy of the detector in `software/ai_detection`: a pre-trained **YOLOv8n** neural
 network (80 COCO classes) run with `onnxruntime` on CPU, offline. It detects
 objects such as boats, people, cars and birds in a photo and writes an alert
 JSON. It is **not** trained on WAM-1 data and does not detect oil sheen or gas
-by itself. In the VTOL story it is the "eye" the aircraft can carry: the
-Gazebo coast world has two boats and a beach line, and frames from the chase
-camera can be fed to the same detector.
+by itself. It has not been run on the simulated flight or on my real flights.
 
 ## Run
 
 ```
-cd vtol_sim/ai
+cd simulation/ai
 python detect.py --image samples/coast_boat.jpg --out runs_boat
 ```
 
@@ -31,7 +29,7 @@ Output: `runs_boat/coast_boat_annotated.jpg` (boxes drawn) and
 ## Tests
 
 ```
-cd vtol_sim/ai
+cd simulation/ai
 python -m unittest discover -s tests -v
 ```
 

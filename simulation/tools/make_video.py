@@ -1,9 +1,9 @@
 """Build the proof video and overlay stills from Gazebo camera frames.
 
-    python vtol_sim/tools/make_video.py \
-        --frames vtol_sim/media/frames --csv vtol_sim/media/gz_run.csv \
-        --video vtol_sim/media/videos/wam1_vtol_gazebo_flight.mp4 \
-        --photos vtol_sim/media/photos
+    python simulation/tools/make_video.py \
+        --frames simulation/media/frames --csv simulation/media/gz_run.csv \
+        --video simulation/media/videos/wam1_vtol_gazebo_flight.mp4 \
+        --photos simulation/media/photos
 
 Two cameras on the aircraft: the chase camera (rear quarter, in flight) and
 the hover camera (side view, while the aircraft stands on its tail).  The

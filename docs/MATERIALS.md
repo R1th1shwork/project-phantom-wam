@@ -1,6 +1,6 @@
 # Materials used
 
-These are the materials in every prototype. "Reused" means the part has already served in more than one prototype.
+These are the materials in today's prototypes. "Reused" means the part has already served in more than one prototype.
 
 | Material or part | Where it is used | Why this one | End of life |
 |---|---|---|---|
@@ -17,7 +17,7 @@ These are the materials in every prototype. "Reused" means the part has already 
 ### Economical, safe and sustainable
 
 - **Economical.** Five percent infill. A complete fin uses 54 g of plastic.
-- **Safe.** No resin, no fibreglass dust, no chemicals beyond common glue.
+- **Safe.** Today's prototypes need no resin and no chemicals beyond common glue.
 - **Sustainable.** Screwed, not bonded, so that a part can be changed without throwing away its neighbours.
 
 ## Planned for the final aircraft

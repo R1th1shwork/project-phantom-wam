@@ -12,7 +12,7 @@
 | Updated code for the older Arduino Nano design, 28 December 2026 | Computer | Sixteen checks pass on a laptop. Not run on the aircraft, and not flown |
 | WAM-1 balance check, 29 November 2026 | Calculation | Static margin about -47%. Not flyable as drawn |
 | Vertical take-off mission in Gazebo | Simulation | Landed 0.05 m from the pad centre |
-| WAM-1 prints | Print | Tail hub and one fin good, two fins failed |
+| WAM-1 prints | Print | Tail hub, tail tube and four fins printed. Two fins needed a second attempt |
 
 About 28 minutes of flight data are logged across the four flights. The total flying time counted by the founder is more than 32 minutes; the difference is not logged here.
 

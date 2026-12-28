@@ -1,7 +1,8 @@
-# WAM-1 VTOL-CR — proof of run and media index
+# The simulated flight: commands and results
 
-Everything below was run on this machine on 19 Dec 2026. Commands are shown
-with the outputs that were actually printed. The meshes were built from my WAM-1
+I ran everything below on my laptop on 19 December 2026. Under each command is
+what it printed. The folder was called `vtol_sim` at that time, and the paths below use
+its name today, `simulation`. The meshes were built from my WAM-1
 CAD, which is kept in my CAD files.
 
 ## 1. Tools and environment
@@ -18,7 +19,7 @@ CAD, which is kept in my CAD files.
 ## 2. Meshes and model
 
 ```
-python vtol_sim/tools/build_meshes.py
+python simulation/tools/build_meshes.py
 ```
 
 Produces 14 STL files in `gazebo/models/wam1_vtol/meshes/` (4.8 MB total) and
@@ -32,7 +33,7 @@ tail at x = -0.486 m, wing from y = -0.498 to +0.498 m.
 ## 3. Unit tests
 
 ```
-python -m unittest discover -s vtol_sim/tests -v
+python -m unittest discover -s simulation/tests -v
 ```
 
 ```
@@ -67,7 +68,7 @@ joints that were not commanded reported no motion ("moved 0.0").
 ## 5. Stand-alone 6-DOF check (no Gazebo)
 
 ```
-python vtol_sim/tools/sim_local.py --out vtol_sim/media/local_run.csv
+python simulation/tools/sim_local.py --out simulation/media/local_run.csv
 ```
 
 ```
@@ -76,7 +77,7 @@ max speed 17.50 m/s, min z 0.565 m, final phase DONE
 phase timeline: IDLE@0.0s -> TAKEOFF@1.0s -> HOLD@11.4s -> TRANSITION@12.9s -> CRUISE@21.9s -> TRANSITION_BACK@43.0s -> HOVER_RETURN@50.5s -> DESCENT@51.6s -> LANDED@66.2s
 cruise: mean V 16.76 m/s, alt 20.1..26.6 m, max |roll| 31.7 deg, mean |pitch| 6.2 deg, mean T 1.59 N, max |de| 3.5 deg, max |da| 10.2 deg
 final: x -0.03 y -0.05 z 0.565 m, xy distance to pad 0.06 m
-csv: vtol_sim/media/local_run.csv
+csv: simulation/media/local_run.csv
 RESULT: PASS
 ```
 
@@ -86,7 +87,7 @@ script `sweep.py`, not in the repo) reaches LANDED / DONE for all 9 variants.
 ## 6. Gazebo run
 
 ```
-cd vtol_sim/gazebo
+cd simulation/gazebo
 pixi run python ../tools/gz_run.py --out ../media/gz_run.csv --frames ../media/frames
 ```
 
@@ -168,10 +169,10 @@ the report.
 ## 7. Plots, photos and video
 
 ```
-python vtol_sim/tools/make_plots.py --csv vtol_sim/media/gz_run.csv --out-dir vtol_sim/media/photos --tag gazebo
-python vtol_sim/tools/make_plots.py --csv vtol_sim/media/local_run.csv --out-dir vtol_sim/media/photos --tag local
-python vtol_sim/tools/make_video.py --frames vtol_sim/media/frames --csv vtol_sim/media/gz_run.csv \
-    --video vtol_sim/media/videos/wam1_vtol_gazebo_flight.mp4 --photos vtol_sim/media/photos --fps 10
+python simulation/tools/make_plots.py --csv simulation/media/gz_run.csv --out-dir simulation/media/photos --tag gazebo
+python simulation/tools/make_plots.py --csv simulation/media/local_run.csv --out-dir simulation/media/photos --tag local
+python simulation/tools/make_video.py --frames simulation/media/frames --csv simulation/media/gz_run.csv \
+    --video simulation/media/videos/wam1_vtol_gazebo_flight.mp4 --photos simulation/media/photos --fps 10
 ```
 
 Video file (checked with `imageio_ffmpeg.read_frames`): H.264, yuv420p,
@@ -193,21 +194,17 @@ Video file (checked with `imageio_ffmpeg.read_frames`): H.264, yuv420p,
 | `media/photos/08_landed_tail_pegs.jpg` | 55 KB | t = 67.14 s, landed on the tail pegs |
 | `media/photos/flight_profile_gazebo.png` | 260 KB | 6-panel telemetry plot |
 | `media/photos/mission_map_gazebo.png` | 115 KB | top-down track + altitude profile |
-| `media/photos/flight_profile_local.png`, `mission_map_local.png` | — | same plots for the stand-alone check |
+| `media/photos/flight_profile_local.png`, `mission_map_local.png` | | same plots for the stand-alone check |
 | `media/gz_run.csv` | 677 KB | Gazebo telemetry, 1404 rows at 20 Hz |
 | `media/local_run.csv` | 547 KB | stand-alone check telemetry, 1363 rows at 20 Hz |
 | `media/frames/` | 12 MB, 705 JPEGs | raw camera frames (local only, not in the repo) |
 | `media/gz_server.log` | 8 KB | Gazebo server log of the proof run |
 
-The photos and plots were viewed after generation: the aircraft stands on its
-tail pegs, the blue gimbal and the orange/grey rotor pair are at the tail
-cone, the flaps and flaperons are visible on the X-tail and wing, and the
-overlay text is readable.
 
-## 8. AI image detector (`vtol_sim/ai/`)
+## 8. AI image detector (`simulation/ai/`)
 
 ```
-cd vtol_sim/ai
+cd simulation/ai
 python detect.py --image samples/coast_boat.jpg --out runs_boat
 ```
 
@@ -231,7 +228,7 @@ Ran 4 tests in 0.034s
 OK
 ```
 
-Earlier saved outputs are kept in `runs_coast/`. Run times: about 0.3–0.5 s per
+Earlier saved outputs are kept in `runs_coast/`. Run times: about 0.3 to 0.5 s per
 image on CPU. The detector is pre-trained on COCO; it is not trained on WAM-1
 data and was not run on the Gazebo frames.
 
@@ -247,13 +244,13 @@ data and was not run on the Gazebo frames.
 - It does not show a clean pitch-up: at t ≈ 46 s the flaps are saturated and
   chatter between +51.6° and −51.6° on the LR hinge, and the aircraft climbs
   about 9 m while it slows. It lands 0.05 m from the pad centre, but the
-  maneuver needs tuning.
+  manoeuvre needs tuning.
 
 ## 10. Reproduce from scratch
 
-1. `python vtol_sim/tools/build_meshes.py` (needs trimesh, numpy, fast-simplification).
-2. `python -m unittest discover -s vtol_sim/tests -v`.
-3. `python vtol_sim/tools/sim_local.py --out vtol_sim/media/local_run.csv`.
-4. `cd vtol_sim/gazebo && pixi install && pixi run python ../tools/gz_run.py --out ../media/gz_run.csv --frames ../media/frames`.
-5. `python vtol_sim/tools/make_plots.py ...` and `make_video.py ...` as above.
-6. `cd vtol_sim/ai && python detect.py --image samples/coast_boat.jpg --out runs_boat && python -m unittest discover -s tests -v`.
+1. `python simulation/tools/build_meshes.py` (needs trimesh, numpy, fast-simplification).
+2. `python -m unittest discover -s simulation/tests -v`.
+3. `python simulation/tools/sim_local.py --out simulation/media/local_run.csv`.
+4. `cd simulation/gazebo && pixi install && pixi run python ../tools/gz_run.py --out ../media/gz_run.csv --frames ../media/frames`.
+5. `python simulation/tools/make_plots.py ...` and `make_video.py ...` as above.
+6. `cd simulation/ai && python detect.py --image samples/coast_boat.jpg --out runs_boat && python -m unittest discover -s tests -v`.

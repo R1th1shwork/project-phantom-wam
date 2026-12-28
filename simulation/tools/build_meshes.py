@@ -16,7 +16,7 @@ hinge point and the rotating part is written with the axis reported in
 mesh_report.json.  Static hull parts stay in the body frame.
 
 Run from the repo root:
-    python vtol_sim/tools/build_meshes.py
+    python simulation/tools/build_meshes.py
 """
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ import trimesh
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 SRC = os.path.join(REPO, "assembly_v36")
-OUT = os.path.join(REPO, "vtol_sim", "gazebo", "models", "wam1_vtol", "meshes")
+OUT = os.path.join(REPO, "simulation", "gazebo", "models", "wam1_vtol", "meshes")
 
 Y_CG_MM = -465.0
 Z_CG_MM = 25.0

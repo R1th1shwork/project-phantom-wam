@@ -1,4 +1,4 @@
-# WAM-1 VTOL-CR — simulation report (tail-sitter, rear coaxial vector unit)
+# WAM-1 VTOL-CR: simulation report (tail-sitter, rear coaxial vector unit)
 
 *Project Phantom · 19 Dec 2026 · simulation only, nothing built or flown*
 
@@ -30,7 +30,7 @@ X-tail.
 `tools/build_meshes.py` reads the v38 STL exports in `assembly_v36/` (my CAD files) and
 `parts/Flaperon*.stl`, and writes 14 STL meshes in
 `gazebo/models/wam1_vtol/meshes/` (about 4.8 MB total, decimated with quadric
-decimation to 24–28k faces per big part):
+decimation to 24 to 28k faces per big part):
 
 | Mesh | Source parts | Faces out |
 |---|---|---|
@@ -209,11 +209,11 @@ straight at the pad.
 |---|---|---|---|
 | IDLE | 0.0 | 1.0 | on the pegs, z = 0.565 m |
 | TAKEOFF | 1.0 | 10.3 | z 0.57 → 19.7 m, max climb 2.00 m/s, peak thrust 22.6 N (T/W 1.49) |
-| HOLD | 11.4 | 1.5 | 19.7 – 20.0 m, thrust 14.5 N |
-| TRANSITION | 12.9 | 9.0 | body tilt 0° → 78°, speed to 16.2 m/s, z 19.6 – 25.8 m |
-| CRUISE | 21.9 | 21.2 | mean V 16.76 m/s (15.83 – 17.28), alt 20.1 – 26.6 m, max roll 31.5°, mean pitch 6.1°, mean thrust 1.56 N, max de 3.5°, da −10.7 … +7.9° |
+| HOLD | 11.4 | 1.5 | 19.7 to 20.0 m, thrust 14.5 N |
+| TRANSITION | 12.9 | 9.0 | body tilt 0° → 78°, speed to 16.2 m/s, z 19.6 to 25.8 m |
+| CRUISE | 21.9 | 21.2 | mean V 16.76 m/s (15.83 to 17.28), alt 20.1 to 26.6 m, max roll 31.5°, mean pitch 6.1°, mean thrust 1.56 N, max de 3.5°, da −10.7 … +7.9° |
 | TRANSITION_BACK | 43.1 | 7.4 | V 17.5 → 3.0 m/s, z 21.1 → 30.4 m, peak thrust 15.0 N, de/dr reach ±25.8°, LR hinge ±51.6° |
-| HOVER_RETURN | 50.5 | 1.0 | tail-sit over the pad, 27.4 – 28.5 m |
+| HOVER_RETURN | 50.5 | 1.0 | tail-sit over the pad, 27.4 to 28.5 m |
 | DESCENT | 51.6 | 14.6 | vertical at up to 2.0 m/s, z 27.4 → 0.60 m |
 | LANDED / DONE | 66.2 | 4.0 | touchdown at (−0.02, −0.05) m, **0.05 m from pad centre**, z = 0.565 m |
 
@@ -221,11 +221,11 @@ Max logged airspeed 17.49 m/s, gimbal pitch max |13.4°|, gimbal yaw max
 |7.1°|, 705 camera frames (378 chase, 327 hover), 70.5 s of video.
 
 **The ±51.6° flap spike at t ≈ 46 s.** In the flight profile the LR hinge
-(orange) spikes to ±51.6° at 45.8 – 46.7 s and flips sign between steps. From
+(orange) spikes to ±51.6° at 45.8 to 46.7 s and flips sign between steps. From
 the CSV: `de = dr = ±25.78°` (the ±0.45 rad command limit), so
 `LR = −de − dr = ∓51.57° = ∓0.90 rad`; the joint limit is ±0.92 rad, so the
 joint itself does not clip. `da` never passes 10.7°. The sign flip is
-controller chattering with the surfaces saturated — see the rough edge.
+controller chattering with the surfaces saturated, see the rough edge.
 
 ### 7.2 Stand-alone 6-DOF check (`media/local_run.csv`)
 
@@ -270,7 +270,7 @@ repo.
 
 ### 7.5 Unit tests
 
-`python -m unittest discover -s vtol_sim/tests -v`: **14 tests OK**.
+`python -m unittest discover -s simulation/tests -v`: **14 tests OK**.
 
 ## 8. Problems found and fixed while building this
 
@@ -307,7 +307,7 @@ repo.
 9. **Still rough: flap chatter in the pitch-up.** At t ≈ 46 s `de` and `dr`
    sit at ±25.78° and the solved sign flips from step to step; the LR hinge
    flips between +51.57° and −51.57°. The 20 Hz log records it, the aircraft
-   recovers and lands, but the maneuver is not smooth. Not fixed.
+   recovers and lands, but the manoeuvre is not smooth. Not fixed.
 
 ## 9. Limits and risks
 
@@ -317,7 +317,7 @@ repo.
 - **Thrust is not Gazebo motor physics.** The force is applied on `base_link`
   by the Python script; the rotor links spin visually, slower than real.
 - **Simple aero.** No CFD/VSPAERO, no prop slipstream, no ground effect, no
-  rotor–wing or rotor–tail interference, no wind or turbulence, no
+  rotortowing or rotortotail interference, no wind or turbulence, no
   compressibility, no structural flexibility. Transition and hover numbers
   are only as good as these assumptions.
 - **Aero surfaces are linear.** Control surfaces saturate at ±25.8° (`de`,

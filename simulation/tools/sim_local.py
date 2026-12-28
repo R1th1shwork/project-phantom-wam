@@ -5,7 +5,7 @@ Physics: RK4 at 400 Hz; controller at 100 Hz.  The aircraft starts on its tail
 (nose up, 90 deg pitch) on the X-tail landing pegs, 0.565 m CG height.
 
 Run from the repo root:
-    python vtol_sim/tools/sim_local.py [--out vtol_sim/media/local_run.csv]
+    python simulation/tools/sim_local.py [--out simulation/media/local_run.csv]
 """
 from __future__ import annotations
 

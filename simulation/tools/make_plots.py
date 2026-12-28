@@ -1,7 +1,7 @@
 """Telemetry plots from a WAM-1 VTOL-CR (v2 tail-sitter) run CSV.
 
-    python vtol_sim/tools/make_plots.py --csv vtol_sim/media/gz_run.csv \
-        --out-dir vtol_sim/media/photos --tag gazebo
+    python simulation/tools/make_plots.py --csv simulation/media/gz_run.csv \
+        --out-dir simulation/media/photos --tag gazebo
 """
 from __future__ import annotations
 

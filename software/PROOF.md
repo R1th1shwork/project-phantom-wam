@@ -1,9 +1,8 @@
-# Proof of run (19 Dec 2026, this machine)
+# Proof of run (19 Dec 2026, my laptop)
 
-All commands ran from inside the `phantom_software` folder on my laptop.
-These are the real outputs from that run.
+I ran these on my laptop, inside the software folder. Under each command is what it printed.
 
-## 1. AI image detector — ran on CPU, real detections
+## 1. AI image detector: ran on CPU, real detections
 
 Command:
 
@@ -49,7 +48,7 @@ The model is pre-trained YOLOv8n (COCO 80 classes), downloaded from
 It detects objects, not oil sheen. Training a custom sheen detector needs a
 labelled dataset and is not done.
 
-## 2. Mercury dashboard — server ran, live data + alerts
+## 2. Mercury dashboard: server ran, live data + alerts
 
 Command:
 
@@ -81,7 +80,7 @@ The page was opened in the browser at `http://127.0.0.1:8765`; screenshot:
 `mercury_dashboard/static/dashboard_screenshot.png` (live pill, sensor tiles,
 3 charts, alert log with gas plume, PM2.5 and PM10 alerts).
 
-## 3. Phantom V-1 FC — control logic ran on PC (C++ not compiled here)
+## 3. Phantom V-1 FC: control logic ran on PC (C++ not compiled here)
 
 Command:
 
@@ -113,5 +112,5 @@ RESULT: PASS
 
 `tools/host_sim.py` is a Python copy of the C++ PID, mixer and failsafe math.
 The C++ sources (`src/*.cpp`, `include/*.h`, `platformio.ini`) were not
-compiled because this machine has no PlatformIO or Teensy toolchain.
+compiled because my laptop has no PlatformIO or Teensy toolchain.
 Not yet written: SBUS parser, environmental sensor drivers, GPS, NRF24.

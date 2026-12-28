@@ -14,7 +14,7 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 36 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 228 pages, with an index |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 225 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
@@ -23,7 +23,7 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 
 ## Why I am doing this
 
-The data arrives too late.
+Data about the air often arrives too late.
 
 A ground station reads one point very well. A satellite reads a whole region, on its own schedule. Between them is a gap, from the ground to a few hundred metres. That is the air people breathe. It is also the air a leak, a fire or a dust source moves through first.
 
@@ -158,7 +158,7 @@ The final aircraft will not be 3D printed. Printing is for prototypes. The plan 
 
 ## Sustainability
 
-It would be strange to build a machine for the environment that harms it. So every choice has to waste less.
+A machine for the environment should not harm it, so every choice has to waste less.
 
 | Stage | What I do |
 |---|---|

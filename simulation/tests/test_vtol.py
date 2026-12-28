@@ -1,6 +1,6 @@
 """Unit tests for the WAM-1 VTOL-CR (v2 tail-sitter) aero, propulsion, controller.
 
-    python -m unittest discover -s vtol_sim/tests -v
+    python -m unittest discover -s simulation/tests -v
 """
 from __future__ import annotations
 

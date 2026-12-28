@@ -72,7 +72,7 @@ origin = hinge point, +X = hinge axis. The fixed kit parts (`gimbal_base`,
 ## Run
 
 ```
-cd vtol_sim/gazebo
+cd simulation/gazebo
 pixi install
 pixi run python ../tools/gz_run.py --out ../media/gz_run.csv --frames ../media/frames
 ```
@@ -80,7 +80,7 @@ pixi run python ../tools/gz_run.py --out ../media/gz_run.csv --frames ../media/f
 The runner starts `gz sim -v 3 -s -r worlds/wam1_coast.sdf` itself with
 `GZ_SIM_RESOURCE_PATH=models`, waits for the first poses, flies the full
 mission, drives the joints, writes the CSV and camera frames, and stops the
-server. On this machine the run took about 138 s of wall time for 68 s of
+server. On my laptop the run took about 138 s of wall time for 68 s of
 simulated flight (headless OGRE2 camera rendering at 2 cameras x 10 Hz is the
 slow part).
 
