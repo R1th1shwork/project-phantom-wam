@@ -8,6 +8,11 @@ Each folder says what kind of test it is. Sound has been removed. Personal detai
 |---|---|---|
 | [01-first-flight-18-january-2026](flight/01-first-flight-18-january-2026.mp4) | Take-off and climb of the FMS Ranger with my sensor payload | 18 |
 | [02-rolling-out-18-january-2026](flight/02-rolling-out-18-january-2026.mp4) | The Ranger rolling out before the flight | 5 |
+| [03-flights-3-and-4-apprentice-low-pass](flight/03-flights-3-and-4-apprentice-low-pass.mp4) | The E-flite Apprentice passes low over the runway. I am at the controls | 6 |
+| [04-flights-3-and-4-apprentice-climbing](flight/04-flights-3-and-4-apprentice-climbing.mp4) | The Apprentice climbing away | 4 |
+| [05-flights-3-and-4-apprentice-in-the-air](flight/05-flights-3-and-4-apprentice-in-the-air.mp4) | The Apprentice flying a circuit | 10 |
+
+On flights 3 and 4 a qualified pilot stood beside me with his own transmitter, ready to take over. His face is cut out of the clips.
 
 ## Indoor power tests
 

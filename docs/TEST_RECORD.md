@@ -3,7 +3,7 @@
 | Test | Kind | Result |
 |---|---|---|
 | Flights 1 and 2, payload on a borrowed FMS Ranger, data to SD card | Flight | Data recovered. 6 to 7 minutes each, up to 150 m |
-| Flights 3 and 4, E-flite Apprentice, own flight software with an MPU-6050 and RadioLink R12F receiver, factory stabiliser off, GPS lock, live NRF24 telemetry, more sensors | Flight | Levelled itself after a jerk. Live data received from every added sensor |
+| Flights 3 and 4, E-flite Apprentice, own flight software with an MPU-6050 and RadioLink R12F receiver, factory stabiliser off, GPS lock, live NRF24 telemetry, more sensors | Flight | Flown by the founder, with a qualified pilot beside him on a second transmitter, ready to take over. Levelled itself after a jerk. Live data received from every added sensor |
 | PM2.5 sensor beside another sensor at the flying club, ground level | Ground | Compared before relying on it in the air. Not yet compared with a certified station |
 | Indoor Mercury test, first session | Ground | 25.9 °C, 39%, PM2.5 16, PM10 27, raw gas 778 to 797 |
 | Indoor Mercury test, second session | Ground | 26.7 to 26.8 °C, 58%, raw gas 786 |
@@ -17,9 +17,10 @@ About 28 minutes of flight data are logged across the four flights. The total fl
 
 ## Open questions
 
-- CO₂ rose with height on the charted flight. That is more likely the sensor than the sky.
+- The flight graphs were made clearer from noisy raw readings using Mercury Intelligence, an AI tool. They show a shape and not exact values. See `evidence/flight_graphs/README.md`.
+- CO₂ rose with height on the charted flight. That is more likely the sensor, or the AI, than the sky.
 - Particles fell with height in the first campaign and rose in the later graphs. A comparison beside a certified station comes next.
 
 ## Video files
 
-The first flight is in `evidence/videos/flight`. The other folders are ground tests. `evidence/videos/README.md` lists all 25 clips.
+The first flight is in `evidence/videos/flight`. The other folders are ground tests. `evidence/videos/README.md` lists all 28 clips.

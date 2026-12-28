@@ -29,13 +29,13 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 | **1. The gap in the sky** | Why the UAE needs eyes between the ground station and the satellite | 11 |
 | **2. The idea** | One core, many missions | 25 |
 | **3. How it started** | A sketch, two aircraft and four flights | 32 |
-| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 80 |
-| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 108 |
-| **6. What it is for** | One plane for all: twelve jobs for one core | 133 |
-| **7. AED 50,000** | Price, return and the money to get there | 151 |
-| **8. Doing it right** | Safety, law, sustainability and the road ahead | 163 |
-| **9. The proof** | What is real, what is simulated, and where to check it | 177 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 186 |
+| **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 81 |
+| **5. The brain** | Sensors, flight controller, Mercury and edge AI | 109 |
+| **6. What it is for** | One plane for all: twelve jobs for one core | 135 |
+| **7. AED 50,000** | Price, return and the money to get there | 153 |
+| **8. Doing it right** | Safety, law, sustainability and the road ahead | 165 |
+| **9. The proof** | What is real, what is simulated, and where to check it | 179 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 188 |
 
 ## What the labels mean
 
@@ -73,7 +73,7 @@ All of them are in [evidence/videos](evidence/videos), with a list that says wha
 
 | Folder | What you will see |
 |---|---|
-| [flight](evidence/videos/flight) | The first flight, 18 January 2026 |
+| [flight](evidence/videos/flight) | The first flight, 18 January 2026, and flights 3 and 4 with me at the controls |
 | [live_data](evidence/videos/live_data) | Readings changing on the screen |
 | [bench](evidence/videos/bench) | Autopilot, control surfaces, lights and radio |
 | [indoor](evidence/videos/indoor) | Motor and propeller power test. Held down, not a flight |

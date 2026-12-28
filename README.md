@@ -14,10 +14,10 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
 | 10 minutes | [The 12-page version](docs/Project-Phantom-judge-version.pdf) |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 218 pages, with an index |
-| A doubt | [All 25 test videos](evidence/videos), sorted, with a note on each one |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 220 pages, with an index |
+| A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
-**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
+**On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
 
 ---
 
@@ -83,11 +83,17 @@ A pilot let me fit my box inside his FMS Ranger. A qualified pilot flew it. I di
 
 A memory card tells you what happened. I wanted to know what was *happening*. So I added a radio link and wrote a ground station.
 
-Flights 3 and 4 were on an E-flite Apprentice. The factory stabiliser was switched off. A motion sensor told my software which way was level. It held GPS lock and sent every added sensor down live.
+Flights 3 and 4 were on an E-flite Apprentice. **This time I was on the controls.** The factory stabiliser was switched off. A motion sensor told my software which way was level, and the software helped me hold it there. It kept GPS lock and sent every added sensor down live.
+
+A qualified pilot stood beside me with his own transmitter. If my software had failed, he could have taken full manual control and brought the aircraft down safely.
+
+![Flights 3 and 4](docs/pictures/apprentice_flight.jpg)
+
+Watch: [low pass](evidence/videos/flight/03-flights-3-and-4-apprentice-low-pass.mp4) · [climbing](evidence/videos/flight/04-flights-3-and-4-apprentice-climbing.mp4) · [in the air](evidence/videos/flight/05-flights-3-and-4-apprentice-in-the-air.mp4)
 
 ![The Apprentice and the Dolphin at home](docs/pictures/ph_two.jpg)
 
-This is one of my graphs: fine particles against height.
+This is one of my graphs: fine particles against height. The raw readings were noisy, so **I made the graph clearer using Mercury Intelligence**, the AI tool in my ground station. Use it for the shape, not for exact values. [More about the graphs](evidence/flight_graphs/README.md)
 
 ![Particles against height](docs/pictures/fl_pm.jpg)
 
@@ -148,6 +154,22 @@ WAM means White Angel Mark. White takes in less heat. An angel looks after peopl
 
 The final aircraft will not be 3D printed. Printing is for prototypes. The plan is fibreglass and carbon fibre with a honeycomb core, in sections, so that one damaged part is replaced and not the whole wing.
 
+## Sustainability
+
+It would be strange to build a machine for the environment that harms it. So every choice has to waste less.
+
+| Stage | What I do |
+|---|---|
+| **Flying** | Electric. No fuel is burned in the air |
+| **Material** | PLA, a plastic made from plants, at 5 percent infill. One fin is 54 g |
+| **Repair** | Screws before glue. Replace one part, and keep the rest |
+| **Second life** | Motors, servos, radio and sensors move to the next prototype |
+| **End** | Plastic sorted. Batteries and electronics to proper collection |
+
+A kilometre of flight should cost about **0.5 g of CO₂**, calculated. A diesel pickup gives off about 320 g. The larger gain is in what the aircraft finds: a waste pile that is warming, a leak or a dust source, **while it is still small**.
+
+What is still hard: the planned composites are harder to recycle than printed plastic. My answer is small sections, so that less is thrown away, and less often.
+
 ## The brain
 
 ![Phantom V-1 flight controller](docs/pictures/ph_fc.jpg)
@@ -175,7 +197,7 @@ Every claim has a label. **Flown** means it happened in the air. **Built** means
 | What I say | State | Where to check |
 |---|---|---|
 | Flights 1 and 2: my sensor payload on a borrowed FMS Ranger, up to about 150 m | **Flown** | [First flight](evidence/videos/flight), [graphs](evidence/flight_graphs), [test record](docs/TEST_RECORD.md) |
-| Flights 3 and 4: my own flight software on an E-flite Apprentice, with GPS lock and live telemetry | **Flown** | [Test record](docs/TEST_RECORD.md) |
+| Flights 3 and 4: my own flight software on an E-flite Apprentice, with GPS lock and live telemetry | **Flown** | [Flight videos](evidence/videos/flight), [test record](docs/TEST_RECORD.md) |
 | Live readings from my sensors | **Built** | [Live data videos](evidence/videos/live_data) |
 | Dolphin: autopilot, radio, lights, motor | **Ground tested. Not flown** | [Indoor](evidence/videos/indoor) and [bench](evidence/videos/bench) videos |
 | Mercury and the offline AI detector | **Built**, run on sample data | [software](software), tests below |
@@ -186,7 +208,7 @@ Every claim has a label. **Flown** means it happened in the air. **Built** means
 | Vertical take-off and landing | **Simulated** | [simulation](simulation) |
 | WAM-4 and its station | **Concept** | [cad/wam4_station_concept](cad/wam4_station_concept) |
 
-**What is not here yet.** There is no video of flights 3 and 4, and the flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
+**What is not here yet.** The raw flight log is not here, and the flight graphs were made clearer using AI. The flight software in [flight_control_bench](software/flight_control_bench) is a bench version and not the one used on those flights. The payload flights carried my electronics on aircraft made by others. My own airframes come next.
 
 ## What went wrong
 
@@ -218,7 +240,7 @@ If a step fails, the next one waits.
 | Folder | What is inside |
 |---|---|
 | [`docs/`](docs) | Full document, 12-page version, test record, materials |
-| [`evidence/`](evidence) | The demo video, 25 test videos, flight graphs, photographs |
+| [`evidence/`](evidence) | The demo video, 28 test videos, flight graphs, photographs |
 | [`cad/`](cad) | 3D models: WAM-1, WAM-2, WAM-3, thrust vectoring, X1300 mounts, WAM-4 station concept |
 | [`blueprints/`](blueprints) | Drawings as PDF and JPG |
 | [`electronics/`](electronics) | KiCad boards and factory files, versions 1 and 2 |
