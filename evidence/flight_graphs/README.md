@@ -1,6 +1,6 @@
 # Flight graphs
 
-**The graphs numbered 30 to 34 were made clearer using Mercury Intelligence, the AI tool connected to my ground station.** My sensors measured the air in flight. The raw readings were noisy and hard to read, so the AI turned them into clean curves. The flight was rough, so some readings were left out and the rest were evened out. They are not the raw log.
+**The graphs numbered 30 to 34 were made clearer using Mercury Intelligence, an AI tool that I made for my ground station.** My sensors measured the air in flight. The raw readings were noisy and hard to read, so the AI turned them into clean curves. The flight was rough, so some readings were left out and the rest were evened out. They are not the raw log.
 
 Use them for the general shape, and not for exact values. Making a graph clearer can change numbers, and there are signs of that here:
 

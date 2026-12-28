@@ -13,8 +13,8 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 | If you have | Open |
 |---|---|
 | 5 minutes | [The video](evidence/Project-Phantom-demo-video.mp4): seven short chapters |
-| 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 35 pages. Pages 3 to 13 are the short read |
-| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 226 pages, with an index |
+| 10 minutes | [The judge edition](docs/Project-Phantom-judge-version.pdf): 36 pages. Pages 3 to 13 are the short read |
+| More time | [The full document](docs/Project-Phantom-White-Angel.pdf): 228 pages, with an index |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
@@ -30,6 +30,8 @@ A ground station reads one point very well. A satellite reads a whole region, on
 So I put sensors on a plane.
 
 The goal is **one plane for all**: one core that a school, a farm, a city or a coast guard can fit to its own job. It should be cheap enough to own, and simple enough to repair with a printer and a hex key.
+
+Phantom is a mix of an aeroplane and a helicopter: an aircraft meant to take off straight up, and then fly efficiently on its wing. The payload has flown. The vertical take-off is still a simulation.
 
 ## How it works
 
@@ -93,7 +95,7 @@ Watch: [low pass](evidence/videos/flight/03-flights-3-and-4-apprentice-low-pass.
 
 ![The Apprentice and the Dolphin at home](docs/pictures/ph_two.jpg)
 
-This is one of my graphs: fine particles against height. The raw readings were noisy, so **I made the graph clearer using Mercury Intelligence**, the AI tool in my ground station. Use it for the shape, not for exact values. [More about the graphs](evidence/flight_graphs/README.md)
+This is one of my graphs: fine particles against height. The raw readings were noisy, so **I made the graph clearer using Mercury Intelligence**, an AI tool that I made for my ground station. Use it for the shape, not for exact values. [More about the graphs](evidence/flight_graphs/README.md)
 
 ![Particles against height](docs/pictures/fl_pm.jpg)
 
@@ -217,6 +219,8 @@ A small helicopter gives off about [322 kg of CO₂ equivalent an hour](https://
 ![Mercury with sample data](docs/pictures/ph_dash.jpg)
 
 **The AI detector** finds boats, people and vehicles in photographs, offline. It uses a model that others trained (YOLOv8n). It is tested on sample photographs, not on my flights. [Code](software/ai_detection)
+
+**Another model, not here yet.** I also have another AI model, which I am not uploading yet. I made it to find illegal dumping, oil on water and people who need rescue at sea. In my application I set waypoints for the aircraft. If something moves or changes along that route, the application is made to raise an alert, so that a person can inform the authority. The camera on the aircraft sends live video to my computer, and all the AI runs there, with no cloud. The video link has been tested on the bench and has not flown. Because the model is not public yet, a judge cannot check it, and I do not count it as a tested result.
 
 ## Simulation
 

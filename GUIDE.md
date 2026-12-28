@@ -31,11 +31,11 @@ Open [the full document](docs/Project-Phantom-White-Angel.pdf). It has an index,
 | **3. How it started** | A sketch, two aircraft and four flights | 33 |
 | **4. White Angel** | WAM-1, WAM-2 and WAM-3 | 82 |
 | **5. The brain** | Sensors, flight controller, Mercury and edge AI | 110 |
-| **6. What it is for** | One plane for all: twelve jobs for one core | 136 |
-| **7. AED 50,000** | Price, return and the money to get there | 154 |
-| **8. Doing it right** | Safety, law, sustainability and the road ahead | 168 |
-| **9. The proof** | What is real, what is simulated, and where to check it | 182 |
-| **10. The future** | WAM-4, and a home that runs on the sun | 192 |
+| **6. What it is for** | One plane for all: twelve jobs for one core | 137 |
+| **7. AED 50,000** | Price, return and the money to get there | 155 |
+| **8. Doing it right** | Safety, law, sustainability and the road ahead | 169 |
+| **9. The proof** | What is real, what is simulated, and where to check it | 183 |
+| **10. The future** | WAM-4, and a home that runs on the sun | 194 |
 
 ## What the labels mean
 
